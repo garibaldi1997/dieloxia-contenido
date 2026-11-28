@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27T22:19:22+00:00",
+  "actualizado": "2026-11-28T21:18:56+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -6015,12 +6015,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgQD25XBHHg/",
-        "reach": 3,
+        "reach": 6,
         "saved": 0,
         "shares": 0,
-        "views": 2,
-        "ig_reels_avg_watch_time": 826,
-        "ig_reels_video_view_total_time": 1652
+        "views": 5,
+        "ig_reels_avg_watch_time": 2077,
+        "ig_reels_video_view_total_time": 10389
       },
       "facebook": {
         "reacciones": 0,
@@ -6039,12 +6039,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgQRlYthliv/",
-        "reach": 1,
+        "reach": 7,
         "saved": 0,
         "shares": 0,
-        "views": 1,
-        "ig_reels_avg_watch_time": 1770,
-        "ig_reels_video_view_total_time": 1770
+        "views": 8,
+        "ig_reels_avg_watch_time": 5166,
+        "ig_reels_video_view_total_time": 41333
       },
       "facebook": {
         "reacciones": 0,
@@ -6095,6 +6095,146 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122121414651506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-11-27-reel-tipos-de-duenos": {
+      "tipo": "reel",
+      "fecha": "2026-11-27T16:30:00-06:00",
+      "tema": "Tipos de dueños de negocio en WhatsApp 😅 ¿Cuál eres tú?",
+      "instagram": {
+        "id": "18019846046987631",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgQweapBJes/",
+        "reach": 9,
+        "saved": 0,
+        "shares": 0,
+        "views": 8,
+        "ig_reels_avg_watch_time": 9067,
+        "ig_reels_video_view_total_time": 72543
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2750749818715874/"
+      }
+    },
+    "2026-11-27-reel-historia-cerrajeria": {
+      "tipo": "reel",
+      "fecha": "2026-11-27T18:00:00-06:00",
+      "tema": "Es viernes, 9 de la noche, y tu cerrajería ya cerró 🔑 Pero el WhatsApp sigue sonando.",
+      "instagram": {
+        "id": "17975806068187077",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgQ6yPjTCx7/",
+        "reach": 7,
+        "saved": 0,
+        "shares": 0,
+        "views": 7,
+        "ig_reels_avg_watch_time": 6846,
+        "ig_reels_video_view_total_time": 47923
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1679247550568827/"
+      }
+    },
+    "2026-11-28-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-11-28T08:45:00-06:00",
+      "tema": "¿Cuántas veces al día contestas “¿precio?” 🛍️",
+      "instagram": {
+        "id": "17870648295669512",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgSgHgVDy8D/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122121564363506678"
+      }
+    },
+    "2026-11-28-reel-historia-refaccionaria": {
+      "tipo": "reel",
+      "fecha": "2026-11-28T10:00:00-06:00",
+      "tema": "Es sábado, 10 de la mañana, y tu refaccionaria ya tiene 5 mecánicos en el mostrador 🔧",
+      "instagram": {
+        "id": "18111868895206003",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgSouBNJQm4/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2195736314651741/"
+      }
+    },
+    "2026-11-28-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-11-28T11:00:00-06:00",
+      "tema": "El lunes es quincena (y Cyber Monday). ¿Tu WhatsApp está listo? 💸",
+      "instagram": {
+        "id": "18007533969001217",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgSvhNLmOZ0/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122121587199506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-11-28-reel-historia-tortilleria": {
+      "tipo": "reel",
+      "fecha": "2026-11-28T12:00:00-06:00",
+      "tema": "Son las 12 del día y en tu tortillería la fila ya llega a la esquina 🌮",
+      "instagram": {
+        "id": "18162101902512643",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgS2ZPhMr9C/",
+        "reach": 2,
+        "saved": 0,
+        "shares": 0,
+        "views": 2,
+        "ig_reels_avg_watch_time": 2598,
+        "ig_reels_video_view_total_time": 5196
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1146005798227997/"
       }
     }
   }
