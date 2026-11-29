@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T21:18:56+00:00",
+  "actualizado": "2026-11-29T21:27:58+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -4237,8 +4237,8 @@
         "saved": 0,
         "shares": 0,
         "views": 0,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "ig_reels_avg_watch_time": 362,
+        "ig_reels_video_view_total_time": 362
       },
       "facebook": {
         "reacciones": 0,
@@ -6177,12 +6177,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgSouBNJQm4/",
-        "reach": 0,
+        "reach": 3,
         "saved": 0,
         "shares": 0,
-        "views": 0,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "views": 3,
+        "ig_reels_avg_watch_time": 9748,
+        "ig_reels_video_view_total_time": 29246
       },
       "facebook": {
         "reacciones": 0,
@@ -6223,18 +6223,180 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgS2ZPhMr9C/",
-        "reach": 2,
+        "reach": 53,
         "saved": 0,
         "shares": 0,
-        "views": 2,
-        "ig_reels_avg_watch_time": 2598,
-        "ig_reels_video_view_total_time": 5196
+        "views": 60,
+        "ig_reels_avg_watch_time": 5883,
+        "ig_reels_video_view_total_time": 317735
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1146005798227997/"
+      }
+    },
+    "2026-11-28-reel-historia-sastreria": {
+      "tipo": "reel",
+      "fecha": "2026-11-28T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu sastrería hay 3 trajes esperando ajuste ✂️",
+      "instagram": {
+        "id": "18084541442707333",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgTVq0MpCbf/",
+        "reach": 5,
+        "saved": 0,
+        "shares": 0,
+        "views": 10,
+        "ig_reels_avg_watch_time": 2016,
+        "ig_reels_video_view_total_time": 18144
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1027810770378955/"
+      }
+    },
+    "2026-11-28-reel-historia-papeleria": {
+      "tipo": "reel",
+      "fecha": "2026-11-28T18:00:00-06:00",
+      "tema": "Es sábado, 9 de la noche, y tu papelería ya cerró 🌙",
+      "instagram": {
+        "id": "18190601689420792",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgTfml8hn0f/",
+        "reach": 135,
+        "saved": 0,
+        "shares": 0,
+        "views": 159,
+        "ig_reels_avg_watch_time": 10770,
+        "ig_reels_video_view_total_time": 1475584
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2236989053917152/"
+      }
+    },
+    "2026-11-28-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-11-28T19:30:00-06:00",
+      "tema": "¿Ya te sabes el diccionario del cliente por WhatsApp? 📖😅",
+      "instagram": {
+        "id": "17929530861205480",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgTp4JjDrSo/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122121663195506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-11-29-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-11-29T09:00:00-06:00",
+      "tema": "¿Con cuántos mensajes sin leer arranca tu lunes? 📲",
+      "instagram": {
+        "id": "18034014818860839",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgVGrxPobzF/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122121811845506678"
+      }
+    },
+    "2026-11-29-reel-historia-vivero": {
+      "tipo": "reel",
+      "fecha": "2026-11-29T10:00:00-06:00",
+      "tema": "Es domingo, 10 de la mañana, y tu vivero está lleno 🌿🎄",
+      "instagram": {
+        "id": "18648004549006453",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgVNeveA0zx/",
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "views": 4,
+        "ig_reels_avg_watch_time": 4735,
+        "ig_reels_video_view_total_time": 18941
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1655818922682030/"
+      }
+    },
+    "2026-11-29-reel-historia-polleria": {
+      "tipo": "reel",
+      "fecha": "2026-11-29T12:00:00-06:00",
+      "tema": "Es domingo, 12 del día, y en tu pollería ya hay fila para el pollo asado 🍗",
+      "instagram": {
+        "id": "17929151217205835",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgVbNODtyoM/",
+        "reach": 9,
+        "saved": 0,
+        "shares": 0,
+        "views": 11,
+        "ig_reels_avg_watch_time": 1410,
+        "ig_reels_video_view_total_time": 12690
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/3485649158274818/"
+      }
+    },
+    "2026-11-29-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-11-29T14:30:00-06:00",
+      "tema": "Tu cliente le escribe a 3 negocios. ¿Cuál le contesta primero? 🤔",
+      "instagram": {
+        "id": "17970316479216649",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgVsYQzFthv/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122121866163506678&set=a.122093668107506678&type=3"
       }
     }
   }
