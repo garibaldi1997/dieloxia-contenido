@@ -30,6 +30,6 @@ montar(v => {
     + FX.uiWorld(v, tT + .5, tF + .2, [{ x: 140, y: 1020, w: 800, html: `<div style="display:flex;gap:20px;align-items:center"><div style="font-size:54px">🖐️</div><div><div style="font-size:36px;font-weight:900">Tomar el control</div><div style="font-size:28px;color:#dfeee9">Pasas al chat humano en 1 clic</div></div></div>` }]);
   // 6 · cierre
   if (v > tF) h += cierre(v, tF, C.cierre[0], C.cierre[1]);
-  h += FX.subtitulos(v, W, { y: v > tF ? 1400 : 1330, size: 58 });
+  if (v < tF + .1) h += FX.subtitulos(v, W, { y: 1330, size: 58 }); // sin subtítulos durante el cierre (no se encima con el CTA)
   return h;
 });
