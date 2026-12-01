@@ -3254,5 +3254,29 @@
     "fecha": "2026-12-01",
     "unsplash": "Zm0MFn6jWGo",
     "fotografo": "Revendo"
+  },
+  {
+    "huella": "6b439b252c2cf0e0",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-01-reel-lista-diciembre",
+    "fecha": "2026-12-01",
+    "unsplash": "oqY09oVTa3k",
+    "fotografo": "Rasheed Kemy"
+  },
+  {
+    "huella": "ecd8889859c64270",
+    "archivo": "c.jpg",
+    "pieza": "2026-12-01-reel-lista-diciembre",
+    "fecha": "2026-12-01",
+    "unsplash": "Plii16U9bOU",
+    "fotografo": "Malcolm Lightbody"
+  },
+  {
+    "huella": "1636643d264d2939",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-01-reel-lista-diciembre",
+    "fecha": "2026-12-01",
+    "unsplash": "7AgqAZbogOQ",
+    "fotografo": "Alex Hudson"
   }
 ]
