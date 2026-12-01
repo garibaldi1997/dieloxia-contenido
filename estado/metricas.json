@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T21:27:58+00:00",
+  "actualizado": "2026-12-01T04:13:41+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -6247,12 +6247,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgTVq0MpCbf/",
-        "reach": 5,
+        "reach": 7,
         "saved": 0,
         "shares": 0,
-        "views": 10,
-        "ig_reels_avg_watch_time": 2016,
-        "ig_reels_video_view_total_time": 18144
+        "views": 12,
+        "ig_reels_avg_watch_time": 1802,
+        "ig_reels_video_view_total_time": 19826
       },
       "facebook": {
         "reacciones": 0,
@@ -6339,12 +6339,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgVNeveA0zx/",
-        "reach": 4,
+        "reach": 15,
         "saved": 0,
         "shares": 0,
-        "views": 4,
-        "ig_reels_avg_watch_time": 4735,
-        "ig_reels_video_view_total_time": 18941
+        "views": 17,
+        "ig_reels_avg_watch_time": 3316,
+        "ig_reels_video_view_total_time": 49745
       },
       "facebook": {
         "reacciones": 0,
@@ -6363,12 +6363,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgVbNODtyoM/",
-        "reach": 9,
+        "reach": 96,
         "saved": 0,
         "shares": 0,
-        "views": 11,
-        "ig_reels_avg_watch_time": 1410,
-        "ig_reels_video_view_total_time": 12690
+        "views": 103,
+        "ig_reels_avg_watch_time": 6140,
+        "ig_reels_video_view_total_time": 571032
       },
       "facebook": {
         "reacciones": 0,
@@ -6397,6 +6397,238 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122121866163506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-11-29-reel-historia-llantera": {
+      "tipo": "reel",
+      "fecha": "2026-11-29T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu llantera hay 3 coches esperando y 16 mensajes sin contestar ",
+      "instagram": {
+        "id": "18069252125533819",
+        "comments_count": 0,
+        "like_count": 2,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgV6HoaI3UO/",
+        "reach": 43,
+        "saved": 0,
+        "shares": 0,
+        "views": 45,
+        "ig_reels_avg_watch_time": 3969,
+        "ig_reels_video_view_total_time": 170686
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1003288528993707/"
+      }
+    },
+    "2026-11-29-reel-domingo-noche": {
+      "tipo": "reel",
+      "fecha": "2026-11-29T18:00:00-06:00",
+      "tema": "Domingo, 9 de la noche. ¿Te suena? 😅",
+      "instagram": {
+        "id": "17882380686651299",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgWEbscz9L3/",
+        "reach": 108,
+        "saved": 0,
+        "shares": 0,
+        "views": 130,
+        "ig_reels_avg_watch_time": 7871,
+        "ig_reels_video_view_total_time": 850070
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2339428896850625/"
+      }
+    },
+    "2026-11-29-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-11-29T20:00:00-06:00",
+      "tema": "¿Qué espera tu cliente cuando te escribe en diciembre? 🎄",
+      "instagram": {
+        "id": "18222119479360098",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgWSI3Wib2q/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122121907581506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-11-30-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-11-30T08:45:00-06:00",
+      "tema": "¿Te da pena cobrar por WhatsApp? 😅",
+      "instagram": {
+        "id": "18113352053215892",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgXpv-gDaMD/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 2
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122122057905506678"
+      }
+    },
+    "2026-11-30-reel-historia-mudanzas": {
+      "tipo": "reel",
+      "fecha": "2026-11-30T10:00:00-06:00",
+      "tema": "¿Cuántas cotizaciones se te enfriaron hoy mientras ibas manejando el camión? 🚚",
+      "instagram": {
+        "id": "18390944659233304",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgXySyqBNWk/",
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "views": 4,
+        "ig_reels_avg_watch_time": 2739,
+        "ig_reels_video_view_total_time": 10959
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1787964975590818/"
+      }
+    },
+    "2026-11-30-reel-historia-cocina-economica": {
+      "tipo": "reel",
+      "fecha": "2026-11-30T12:00:00-06:00",
+      "tema": "¿Cuántas comidas se te van mientras estás en la estufa? 🍲",
+      "instagram": {
+        "id": "18156044503551280",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgYAFwrztQh/",
+        "reach": 7,
+        "saved": 0,
+        "shares": 0,
+        "views": 10,
+        "ig_reels_avg_watch_time": 5910,
+        "ig_reels_video_view_total_time": 59104
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/3464218523758732/"
+      }
+    },
+    "2026-11-30-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-11-30T14:00:00-06:00",
+      "tema": "¿De verdad tu cliente busca el precio más bajo? 🤔",
+      "instagram": {
+        "id": "18082845644406641",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgYNyOxjX8E/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122122114395506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-11-30-reel-historia-carpinteria": {
+      "tipo": "reel",
+      "fecha": "2026-11-30T16:30:00-06:00",
+      "tema": "¿Cuántos clósets se te fueron este mes por contestar tarde? 🪚",
+      "instagram": {
+        "id": "18226876387341717",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgYe_SmBRrC/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 2,
+        "ig_reels_avg_watch_time": 9543,
+        "ig_reels_video_view_total_time": 19087
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1800947858701122/"
+      }
+    },
+    "2026-11-30-reel-historia-pinateria": {
+      "tipo": "reel",
+      "fecha": "2026-11-30T18:00:00-06:00",
+      "tema": "¿Cuántas piñatas se te van mientras cenas? 🪅",
+      "instagram": {
+        "id": "18104281586560295",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgYpPAYhppg/",
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "views": 5,
+        "ig_reels_avg_watch_time": 8086,
+        "ig_reels_video_view_total_time": 40433
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1123453073646118/"
+      }
+    },
+    "2026-11-30-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-11-30T20:00:00-06:00",
+      "tema": "Se acabó noviembre. ¿Qué te enseñó tu WhatsApp? 📝",
+      "instagram": {
+        "id": "17888801772513606",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgY27_jDtzT/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122122161123506678&set=a.122093668107506678&type=3"
       }
     }
   }
