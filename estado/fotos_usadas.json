@@ -3182,5 +3182,77 @@
     "fecha": "2026-11-30",
     "unsplash": "kf_PMqfPDxw",
     "fotografo": "Alex Boyd"
+  },
+  {
+    "huella": "e26364ece8e0e028",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-01-reel-historia-renta-autos",
+    "fecha": "2026-12-01",
+    "unsplash": "arUMMyJDDWM",
+    "fotografo": "Lal Smile"
+  },
+  {
+    "huella": "6488e36c8df0efee",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-01-reel-historia-renta-autos",
+    "fecha": "2026-12-01",
+    "unsplash": "iDSsOlqFa8w",
+    "fotografo": "yahdi yasya"
+  },
+  {
+    "huella": "b0b42c6694a4d292",
+    "archivo": "c.jpg",
+    "pieza": "2026-12-01-reel-historia-renta-autos",
+    "fecha": "2026-12-01",
+    "unsplash": "P0cwoMQglXM",
+    "fotografo": "Javier Haro"
+  },
+  {
+    "huella": "5c4ecc5e4bc8e4e0",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-01-reel-historia-renta-mobiliario",
+    "fecha": "2026-12-01",
+    "unsplash": "T8i55B6eGRE",
+    "fotografo": "Andrés"
+  },
+  {
+    "huella": "eca4d0f09c80ac4f",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-01-reel-historia-renta-mobiliario",
+    "fecha": "2026-12-01",
+    "unsplash": "l238yeTR7Q8",
+    "fotografo": "Roman Kravtsov"
+  },
+  {
+    "huella": "ebf696133b06e916",
+    "archivo": "c.jpg",
+    "pieza": "2026-12-01-reel-historia-renta-mobiliario",
+    "fecha": "2026-12-01",
+    "unsplash": "t3Dm_84Gdy4",
+    "fotografo": "Stephanie Valencia"
+  },
+  {
+    "huella": "233b2b73e625860f",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-01-reel-historia-reparacion-celulares",
+    "fecha": "2026-12-01",
+    "unsplash": "Q_I49DIzHu8",
+    "fotografo": "Revendo"
+  },
+  {
+    "huella": "6564e48cb087808c",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-01-reel-historia-reparacion-celulares",
+    "fecha": "2026-12-01",
+    "unsplash": "G3Rqy_OT8uw",
+    "fotografo": "YouVersion"
+  },
+  {
+    "huella": "1c9c9e9a5858c8dc",
+    "archivo": "c.jpg",
+    "pieza": "2026-12-01-reel-historia-reparacion-celulares",
+    "fecha": "2026-12-01",
+    "unsplash": "Zm0MFn6jWGo",
+    "fotografo": "Revendo"
   }
 ]

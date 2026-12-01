@@ -16,7 +16,7 @@ montar(v => {
     C.notifs.forEach((n, i) => { const t0 = i === 0 ? tN + .3 : Q[i - 1] ?? (tN + i); h += nt(v, t0, tC + .3, 70, 420 + i * 175, 880, n[0], n[1]); }); }
   // 3 · cuando por fin contestas: lista perdida
   if (v > tC && v < tA + .2) { h += FX.phone(v, tC, tA + .2, s => lista(s, C.lista.map(f => Object.assign({ lostAt: f.lost ? tL : 0 }, f))), { y: 540 }) + chip(v, tC, tA + .2, C.hora2, 250);
-    h += FX.digitalZoom(v, tL, tA + .2, C.lossN, { pre: '−', suf: ' ' + C.lossTxt, size: 84, y: 370, dur: .6 }); }
+    h += FX.digitalZoom(v, tL, tA + .2, C.lossN, { pre: '−', suf: ' ' + C.lossTxt, size: 84, y: 370, dur: .01 }); }
   // rebobinar
   h += FX.zoomThrough(v, tA, { dur: .8 });
   if (v > tA - .2 && v < tA + .5) h += `<div class="fx"><div class="fx-ab" style="left:0;right:0;top:820px;text-align:center;font-size:190px;opacity:${FX.ventana(v, tA - .2, tA + .5, .15)};filter:drop-shadow(0 0 40px #2fd4b4)">⏪</div></div>`;
