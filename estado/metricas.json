@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T04:13:41+00:00",
+  "actualizado": "2026-12-02T11:59:36+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -5089,12 +5089,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgA09JaEtNp/",
-        "reach": 12,
+        "reach": 13,
         "saved": 0,
         "shares": 0,
-        "views": 11,
-        "ig_reels_avg_watch_time": 2984,
-        "ig_reels_video_view_total_time": 32831
+        "views": 13,
+        "ig_reels_avg_watch_time": 3556,
+        "ig_reels_video_view_total_time": 42674
       },
       "facebook": {
         "reacciones": 0,
@@ -6155,10 +6155,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgSgHgVDy8D/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 1
       },
       "facebook": {
         "reacciones": 0,
@@ -6479,10 +6479,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgXpv-gDaMD/",
-        "reach": 1,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
-        "views": 2
+        "views": 7
       },
       "facebook": {
         "reacciones": 0,
@@ -6501,12 +6501,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgXySyqBNWk/",
-        "reach": 4,
+        "reach": 6,
         "saved": 0,
         "shares": 0,
-        "views": 4,
-        "ig_reels_avg_watch_time": 2739,
-        "ig_reels_video_view_total_time": 10959
+        "views": 6,
+        "ig_reels_avg_watch_time": 2184,
+        "ig_reels_video_view_total_time": 13107
       },
       "facebook": {
         "reacciones": 0,
@@ -6525,12 +6525,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgYAFwrztQh/",
-        "reach": 7,
+        "reach": 13,
         "saved": 0,
         "shares": 0,
-        "views": 10,
-        "ig_reels_avg_watch_time": 5910,
-        "ig_reels_video_view_total_time": 59104
+        "views": 17,
+        "ig_reels_avg_watch_time": 5624,
+        "ig_reels_video_view_total_time": 89990
       },
       "facebook": {
         "reacciones": 0,
@@ -6568,15 +6568,15 @@
       "instagram": {
         "id": "18226876387341717",
         "comments_count": 0,
-        "like_count": 0,
+        "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgYe_SmBRrC/",
-        "reach": 1,
+        "reach": 9,
         "saved": 0,
         "shares": 0,
-        "views": 2,
-        "ig_reels_avg_watch_time": 9543,
-        "ig_reels_video_view_total_time": 19087
+        "views": 13,
+        "ig_reels_avg_watch_time": 8328,
+        "ig_reels_video_view_total_time": 83282
       },
       "facebook": {
         "reacciones": 0,
@@ -6592,15 +6592,15 @@
       "instagram": {
         "id": "18104281586560295",
         "comments_count": 0,
-        "like_count": 0,
+        "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgYpPAYhppg/",
-        "reach": 4,
+        "reach": 117,
         "saved": 0,
         "shares": 0,
-        "views": 5,
-        "ig_reels_avg_watch_time": 8086,
-        "ig_reels_video_view_total_time": 40433
+        "views": 129,
+        "ig_reels_avg_watch_time": 6444,
+        "ig_reels_video_view_total_time": 766860
       },
       "facebook": {
         "reacciones": 0,
@@ -6629,6 +6629,168 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122122161123506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-01-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-01T09:30:00-06:00",
+      "tema": "¿Ya hiciste el resumen del año… de tu WhatsApp? 📊",
+      "instagram": {
+        "id": "17948466219090535",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgaTtBjDrgM/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122122313625506678"
+      }
+    },
+    "2026-12-01-reel-historia-renta-mobiliario": {
+      "tipo": "reel",
+      "fecha": "2026-12-01T12:00:00-06:00",
+      "tema": "Es martes, 12 del día, y ya te piden sillas para 20 posadas 🎄",
+      "instagram": {
+        "id": "17958628029318359",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dgak5aYhd9L/",
+        "reach": 15,
+        "saved": 0,
+        "shares": 0,
+        "views": 18,
+        "ig_reels_avg_watch_time": 1533,
+        "ig_reels_video_view_total_time": 26077
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1788687865526298/"
+      }
+    },
+    "2026-12-01-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-01T13:30:00-06:00",
+      "tema": "Diciembre: el mes con más mensajes… y menos tiempo para contestarlos 😅",
+      "instagram": {
+        "id": "17969604065981299",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgavH5eiWpb/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122122361883506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-01-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-01T15:00:00-06:00",
+      "tema": "¿Ya tienes listo el calendario de tu WhatsApp para diciembre? 🗓️",
+      "instagram": {
+        "id": "18113302718579398",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dga5bfXiY7A/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122122371993506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-01-reel-historia-reparacion-celulares": {
+      "tipo": "reel",
+      "fecha": "2026-12-01T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de celulares hay 18 mensajes sin contestar 📱",
+      "instagram": {
+        "id": "17964791130256290",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgbDuWIhJDd/",
+        "reach": 30,
+        "saved": 0,
+        "shares": 0,
+        "views": 34,
+        "ig_reels_avg_watch_time": 5772,
+        "ig_reels_video_view_total_time": 184714
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2171812273728676/"
+      }
+    },
+    "2026-12-01-reel-lista-diciembre": {
+      "tipo": "reel",
+      "fecha": "2026-12-01T18:00:00-06:00",
+      "tema": "Llegó diciembre. Esto hace todo dueño de negocio 😅🎄",
+      "instagram": {
+        "id": "18186411391386643",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgbODpCJiMh/",
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "views": 4,
+        "ig_reels_avg_watch_time": 673,
+        "ig_reels_video_view_total_time": 2693
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2640410743087348/"
+      }
+    },
+    "2026-12-01-reel-historia-renta-autos": {
+      "tipo": "reel",
+      "fecha": "2026-12-01T19:00:00-06:00",
+      "tema": "¿A qué hora contestas el último mensaje del día? 🌙",
+      "instagram": {
+        "id": "18137206225671405",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgbU51JqrqH/",
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "views": 4,
+        "ig_reels_avg_watch_time": 6346,
+        "ig_reels_video_view_total_time": 25386
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1007553185235845/"
       }
     }
   }
