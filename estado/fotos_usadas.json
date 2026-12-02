@@ -3278,5 +3278,109 @@
     "fecha": "2026-12-01",
     "unsplash": "7AgqAZbogOQ",
     "fotografo": "Alex Hudson"
+  },
+  {
+    "huella": "d830ccb8a0d86cdc",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-02-reel-historia-hamburguesas",
+    "fecha": "2026-12-02",
+    "unsplash": "Ux5tId0y0sc",
+    "fotografo": "Greta Schölderle Möller"
+  },
+  {
+    "huella": "e3ff1e1bd2fcd01e",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-02-reel-historia-hamburguesas",
+    "fecha": "2026-12-02",
+    "unsplash": "a8v0R_ITxWY",
+    "fotografo": "Angel Maldonado"
+  },
+  {
+    "huella": "39f0f068721979c6",
+    "archivo": "c.jpg",
+    "pieza": "2026-12-02-reel-historia-hamburguesas",
+    "fecha": "2026-12-02",
+    "unsplash": "QXxDAuqYcFg",
+    "fotografo": "Amirhossein Shirdelan"
+  },
+  {
+    "huella": "988ac89023896f1f",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-02-reel-historia-salon-eventos",
+    "fecha": "2026-12-02",
+    "unsplash": "eSUXY2puRx0",
+    "fotografo": "Lukas"
+  },
+  {
+    "huella": "e68fbe7092808084",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-02-reel-historia-salon-eventos",
+    "fecha": "2026-12-02",
+    "unsplash": "db1Cf-BSsHg",
+    "fotografo": "John Rodriguez"
+  },
+  {
+    "huella": "0fa9996b6b049bbc",
+    "archivo": "c.jpg",
+    "pieza": "2026-12-02-reel-historia-salon-eventos",
+    "fecha": "2026-12-02",
+    "unsplash": "m_CaYs0abOE",
+    "fotografo": "Justin Chien"
+  },
+  {
+    "huella": "d3ea6ed496d8d4b4",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-02-reel-historia-dulceria",
+    "fecha": "2026-12-02",
+    "unsplash": "8106xd-6LRE",
+    "fotografo": "Jimmy Hu"
+  },
+  {
+    "huella": "395115cd9c5849f0",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-02-reel-historia-dulceria",
+    "fecha": "2026-12-02",
+    "unsplash": "4XDIvy_T4dU",
+    "fotografo": "Mafer Benitez"
+  },
+  {
+    "huella": "abebf170a4a47dc3",
+    "archivo": "c.jpg",
+    "pieza": "2026-12-02-reel-historia-dulceria",
+    "fecha": "2026-12-02",
+    "unsplash": "UlgQN_Aj8uk",
+    "fotografo": "Melyna Valle"
+  },
+  {
+    "huella": "f3f2f4b839170e1c",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-02-reel-historia-abarrotes",
+    "fecha": "2026-12-02",
+    "unsplash": "zLeiNsVydmM",
+    "fotografo": "Anil Reddy"
+  },
+  {
+    "huella": "2db38ac5c1c9d85a",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-02-reel-historia-abarrotes",
+    "fecha": "2026-12-02",
+    "unsplash": "x_HjWfT5VfY",
+    "fotografo": "Víctor G. G. Quiroga"
+  },
+  {
+    "huella": "1113fdc90ac7f96c",
+    "archivo": "c.jpg",
+    "pieza": "2026-12-02-reel-historia-abarrotes",
+    "fecha": "2026-12-02",
+    "unsplash": "g4aTGlvoAxs",
+    "fotografo": "Sloane Yerger"
+  },
+  {
+    "huella": "1f8f9f176f4ec2e6",
+    "archivo": "foto.jpg",
+    "pieza": "2026-12-02-post1",
+    "fecha": "2026-12-02",
+    "unsplash": "HwPiswam8tI",
+    "fotografo": "Ali Pli"
   }
 ]
