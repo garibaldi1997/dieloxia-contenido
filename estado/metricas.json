@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T16:05:31+00:00",
+  "actualizado": "2026-12-04T21:39:16+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -5345,10 +5345,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgFjIA_F4Td/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 4
       },
       "facebook": {
         "reacciones": 0,
@@ -5507,10 +5507,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgIO3I5k2H_/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 5
       },
       "facebook": {
         "reacciones": 0,
@@ -5739,10 +5739,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgLV3FZDa2z/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 2
       },
       "facebook": {
         "reacciones": 0,
@@ -6317,10 +6317,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgVGrxPobzF/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 5
       },
       "facebook": {
         "reacciones": 0,
@@ -6731,7 +6731,7 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgbDuWIhJDd/",
-        "reach": 96,
+        "reach": 97,
         "saved": 0,
         "shares": 0,
         "views": 109,
@@ -6847,12 +6847,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgdJonSP1qs/",
-        "reach": 44,
+        "reach": 46,
         "saved": 0,
         "shares": 0,
-        "views": 54,
-        "ig_reels_avg_watch_time": 5867,
-        "ig_reels_video_view_total_time": 275792
+        "views": 56,
+        "ig_reels_avg_watch_time": 6178,
+        "ig_reels_video_view_total_time": 302725
       },
       "facebook": {
         "reacciones": 0,
@@ -6893,12 +6893,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgdoidRBZs4/",
-        "reach": 2,
+        "reach": 4,
         "saved": 0,
         "shares": 0,
-        "views": 2,
-        "ig_reels_avg_watch_time": 1172,
-        "ig_reels_video_view_total_time": 2344
+        "views": 4,
+        "ig_reels_avg_watch_time": 1396,
+        "ig_reels_video_view_total_time": 5585
       },
       "facebook": {
         "reacciones": 0,
@@ -6917,12 +6917,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dgdy3lvvdmm/",
-        "reach": 2,
+        "reach": 3,
         "saved": 0,
         "shares": 0,
-        "views": 2,
-        "ig_reels_avg_watch_time": 912,
-        "ig_reels_video_view_total_time": 1824
+        "views": 3,
+        "ig_reels_avg_watch_time": 10130,
+        "ig_reels_video_view_total_time": 30390
       },
       "facebook": {
         "reacciones": 0,
@@ -6941,12 +6941,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dgd9IVYS-Y4/",
-        "reach": 72,
+        "reach": 92,
         "saved": 0,
         "shares": 0,
-        "views": 78,
-        "ig_reels_avg_watch_time": 5371,
-        "ig_reels_video_view_total_time": 397524
+        "views": 104,
+        "ig_reels_avg_watch_time": 5148,
+        "ig_reels_video_view_total_time": 494285
       },
       "facebook": {
         "reacciones": 0,
@@ -6975,6 +6975,236 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/122104850127506678/posts/122122794555506678"
+      }
+    },
+    "2026-12-03-reel-historia-pozoleria": {
+      "tipo": "reel",
+      "fecha": "2026-12-03T12:00:00-06:00",
+      "tema": "Es jueves, 12 del día, y en tu pozolería ya te piden 4 ollas para la posada 🍲",
+      "instagram": {
+        "id": "18081079892456796",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgfumHyq3LC/",
+        "reach": 18,
+        "saved": 0,
+        "shares": 0,
+        "views": 20,
+        "ig_reels_avg_watch_time": 4114,
+        "ig_reels_video_view_total_time": 69953
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1363481309129133/"
+      }
+    },
+    "2026-12-03-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-03T14:00:00-06:00",
+      "tema": "Ella ya compró 🛍️… en el negocio que le contestó primero.",
+      "instagram": {
+        "id": "18120902356816357",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dgf8KgvHTzu/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122122829823506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-03-reel-historia-plomeria": {
+      "tipo": "reel",
+      "fecha": "2026-12-03T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu negocio de plomería hay 3 fugas por atender y 16 mensajes si",
+      "instagram": {
+        "id": "17900449095418333",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DggNY0eTJGp/",
+        "reach": 2,
+        "saved": 0,
+        "shares": 0,
+        "views": 3,
+        "ig_reels_avg_watch_time": 1554,
+        "ig_reels_video_view_total_time": 3109
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1954973395530688/"
+      }
+    },
+    "2026-12-03-reel-historia-salchichoneria": {
+      "tipo": "reel",
+      "fecha": "2026-12-03T18:00:00-06:00",
+      "tema": "Es jueves, 9 de la noche, y tu salchichonería ya cerró 🌙",
+      "instagram": {
+        "id": "18128663776930035",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DggXurkgEzg/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 2,
+        "ig_reels_avg_watch_time": 1265,
+        "ig_reels_video_view_total_time": 1265
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1167178299191865/"
+      }
+    },
+    "2026-12-03-reel-historia-pilates": {
+      "tipo": "reel",
+      "fecha": "2026-12-03T19:30:00-06:00",
+      "tema": "Es jueves, 8 de la noche, y en tu estudio de pilates acaba la última clase… con 20 mensaje",
+      "instagram": {
+        "id": "18124497403993428",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dggh9RoIPdr/",
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "views": 4,
+        "ig_reels_avg_watch_time": 2076,
+        "ig_reels_video_view_total_time": 8307
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1509636061033852/"
+      }
+    },
+    "2026-12-03-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-03T21:00:00-06:00",
+      "tema": "3 horas y 37 minutos ⏱️",
+      "instagram": {
+        "id": "18080010674588968",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DggsSQMkST0/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122122900761506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-04-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-04T09:30:00-06:00",
+      "tema": "“Yo no pedí eso.” 😬 La frase más cara de diciembre.",
+      "instagram": {
+        "id": "17971448610214397",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgiCOa4GKUm/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 4
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122123031861506678"
+      }
+    },
+    "2026-12-04-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-04T11:00:00-06:00",
+      "tema": "Tu tienda abre a las 10. Tu cliente escribió a las 7 ☀️",
+      "instagram": {
+        "id": "18152491726568377",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgiMcBVmK9q/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122123049669506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-04-reel-historia-salon-belleza": {
+      "tipo": "reel",
+      "fecha": "2026-12-04T12:00:00-06:00",
+      "tema": "Es viernes, 12 del día, y en tu salón de belleza todas quieren peinado para la posada 💇‍♀️",
+      "instagram": {
+        "id": "18149412634607533",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgiTQrqh3DG/",
+        "reach": 10,
+        "saved": 0,
+        "shares": 0,
+        "views": 11,
+        "ig_reels_avg_watch_time": 3970,
+        "ig_reels_video_view_total_time": 39709
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1164348912991037/"
+      }
+    },
+    "2026-12-04-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-04T14:30:00-06:00",
+      "tema": "Nadie:",
+      "instagram": {
+        "id": "18139721281661802",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgikZeOje1p/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122123076417506678&set=a.122093668107506678&type=3"
       }
     }
   }
