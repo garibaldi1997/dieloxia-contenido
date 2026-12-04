@@ -301,3 +301,10 @@ Garibaldi: "variable los videos para todo tipo de negocio".
 - Salchichonería: solo hay fotos europeas (etiquetas en euros, cubrebocas); se difuminaron precios. Las fotos de pilates (Ahmet Kurt) traen el logo del reformer en la madera: difumínalo.
 - Los agentes no pudieron correr `git checkout origin/main -- voz/` (permiso); usaron `git show origin/main:voz/<n>.mp3 > …`. Indícalo en el BRIEF.
 - Flujo de hoy: guiones a main → 4 agentes con BRIEF → carrusel y posts subidos mientras renderizaban → cada reel a main con `add_reel.sh`. Guiones de 84–90 palabras = SPEED 1.22–1.30.
+
+## 2026-12-04 · Métricas y cuidados técnicos
+- Métricas al 3/12 (medidas 10:05 CDMX): lo mejor completo del 2/12 fue el reel de hamburguesas 19:30 (alcance 72, Jorge) y la dulcería 12:00 (44, Dalia); abarrotes 16:30 y salón de eventos "ya cerró" 18:00 = 2; carrusel 2 e imágenes 0. Del 3/12 aún no hay datos (solo el carrusel en 0). Seguidores: 6, sin cambio. Las 7 piezas del 3/12 se publicaron sin errores.
+- Hoy (viernes): se repitió la estructura del mejor (comida + noche + pedidos por WhatsApp) con alitas en noche de partido a las 19:30 (Jorge, guardar); salón de belleza con peinados de posada 12:00 (Dalia, comentarios), taller de motos 16:30 (Jorge, compartir, estructura de bicicletas) y tintorería "ya cerró" 18:00 (Dalia, seguir). Carrusel en fondo CLARO (prueba contra los oscuros en 0) "“Yo no pedí eso”: 6 datos de una confirmación de pedido + plantilla" 9:30; posts 11:00 (editorial con foto, dieloxia.com) y 14:30 (meme "Nadie: / Tu cliente a las 11:48 pm", seguir).
+- Los 4 agentes anclaron el rebobinado en "regresemos" (coincide con el whoosh de bed_auto) y bajaron los subtítulos a y≈1478 mientras se ve el celular, en su copia de `historia.js`: conviene llevar ambos cambios a la plantilla.
+- Guiones de 86–92 palabras salieron de 36–40 s (salón 39.8 s → SPEED 1.36): vuelve a 80–84 palabras.
+- Sin fotos libres de estilista latina con celular ni de cocinero mexicano en freidora; Polina Kuzovkova (dueño en la puerta con reloj) ya se usó el 28/10. Para posts sirvió "mujer atendiendo su tienda en México" (lang es, página 2): tienda de artesanías de palma.
