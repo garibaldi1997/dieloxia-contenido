@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T21:39:16+00:00",
+  "actualizado": "2026-12-05T21:30:06+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -6941,12 +6941,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dgd9IVYS-Y4/",
-        "reach": 92,
+        "reach": 93,
         "saved": 0,
         "shares": 0,
-        "views": 104,
-        "ig_reels_avg_watch_time": 5148,
-        "ig_reels_video_view_total_time": 494285
+        "views": 105,
+        "ig_reels_avg_watch_time": 5136,
+        "ig_reels_video_view_total_time": 498275
       },
       "facebook": {
         "reacciones": 0,
@@ -7057,12 +7057,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DggXurkgEzg/",
-        "reach": 1,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
-        "views": 2,
-        "ig_reels_avg_watch_time": 1265,
-        "ig_reels_video_view_total_time": 1265
+        "views": 6,
+        "ig_reels_avg_watch_time": 13115,
+        "ig_reels_video_view_total_time": 39347
       },
       "facebook": {
         "reacciones": 0,
@@ -7168,15 +7168,15 @@
       "instagram": {
         "id": "18149412634607533",
         "comments_count": 0,
-        "like_count": 0,
+        "like_count": 2,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgiTQrqh3DG/",
-        "reach": 10,
+        "reach": 59,
         "saved": 0,
         "shares": 0,
-        "views": 11,
-        "ig_reels_avg_watch_time": 3970,
-        "ig_reels_video_view_total_time": 39709
+        "views": 73,
+        "ig_reels_avg_watch_time": 4147,
+        "ig_reels_video_view_total_time": 282038
       },
       "facebook": {
         "reacciones": 0,
@@ -7205,6 +7205,168 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122123076417506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-04-reel-historia-taller-motos": {
+      "tipo": "reel",
+      "fecha": "2026-12-04T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de motos hay 3 motos esperando y 16 mensajes sin cont",
+      "instagram": {
+        "id": "17963185635013612",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgiyJOkKIDt/",
+        "reach": 123,
+        "saved": 0,
+        "shares": 0,
+        "views": 132,
+        "ig_reels_avg_watch_time": 10688,
+        "ig_reels_video_view_total_time": 1325414
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2240924473136443/"
+      }
+    },
+    "2026-12-04-reel-historia-tintoreria": {
+      "tipo": "reel",
+      "fecha": "2026-12-04T18:00:00-06:00",
+      "tema": "Es viernes, 9 de la noche, y tu tintorería ya cerró 🌙",
+      "instagram": {
+        "id": "17963036475014656",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dgi8nXTBkuL/",
+        "reach": 12,
+        "saved": 0,
+        "shares": 0,
+        "views": 14,
+        "ig_reels_avg_watch_time": 8902,
+        "ig_reels_video_view_total_time": 106834
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1009667008394540/"
+      }
+    },
+    "2026-12-04-reel-historia-alitas": {
+      "tipo": "reel",
+      "fecha": "2026-12-04T19:30:00-06:00",
+      "tema": "Es viernes, 8 de la noche, y en tu negocio de alitas es noche de partido 🍗",
+      "instagram": {
+        "id": "17959953786335958",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgjG0PCBUxM/",
+        "reach": 5,
+        "saved": 0,
+        "shares": 0,
+        "views": 7,
+        "ig_reels_avg_watch_time": 1283,
+        "ig_reels_video_view_total_time": 10266
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1156085377465965/"
+      }
+    },
+    "2026-12-05-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-05T09:15:00-06:00",
+      "tema": "Tu mejor vendedor ya te compró 🎄",
+      "instagram": {
+        "id": "17876420454643652",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgklSWMDMHX/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122123256297506678"
+      }
+    },
+    "2026-12-05-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-05T10:30:00-06:00",
+      "tema": "Tú ves un sábado lleno. Tu cliente ve un “leído” sin respuesta 👀",
+      "instagram": {
+        "id": "18183756319448075",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgktvC3GqWD/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122123271003506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-05-reel-historia-adornos": {
+      "tipo": "reel",
+      "fecha": "2026-12-05T12:00:00-06:00",
+      "tema": "Es sábado, 12 del día, y en tu tienda de adornos navideños ya no cabe nadie 🎄",
+      "instagram": {
+        "id": "18124477442057965",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dgk4Cccyp-g/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1375339804576020/"
+      }
+    },
+    "2026-12-05-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-05T14:00:00-06:00",
+      "tema": "Esta semana vas a escribir estas 3 respuestas una y otra vez 😅",
+      "instagram": {
+        "id": "18018050343004918",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DglFwxUjdlt/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122123299389506678&set=a.122093668107506678&type=3"
       }
     }
   }

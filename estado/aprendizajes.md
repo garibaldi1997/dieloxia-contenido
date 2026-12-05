@@ -1,8 +1,8 @@
 # Aprendizajes automáticos
-_Actualizado: 04/12/2026 15:44 CDMX · 300 posts con más de 24 h (historias excluidas)._
+_Actualizado: 05/12/2026 15:36 CDMX · 308 posts con más de 24 h (historias excluidas)._
 
 ## Seguidores
-- **dieloxia** (2026-12-04): Instagram 6 (+4 desde 2026-10-15), Facebook 0 (+0)
+- **dieloxia** (2026-12-05): Instagram 6 (+4 desde 2026-10-15), Facebook 0 (+0)
 
 ## Mejores 3 (repetir el patrón: formato, tipo de gancho, hora)
 - **Es sábado, 9 de la noche, y tu papelería ya cerró 🌙** · reel · sábado 18:00 · alcance 135, vistas 159, guardados 0, compartidos 0, comentarios 0
@@ -10,33 +10,33 @@ _Actualizado: 04/12/2026 15:44 CDMX · 300 posts con más de 24 h (historias exc
 - **Es sábado por la mañana y tu gimnasio está lleno 🏋️** · reel · sábado 10:00 · alcance 120, vistas 131, guardados 0, compartidos 0, comentarios 0
 
 ## Peores 3 (no repetir ese gancho/formato/hora tal cual)
-- **El ticket que nadie te da en diciembre 🧾** · imagen · miércoles 14:00 · alcance 0, puntaje 0
-- **El maratón Guadalupe-Reyes ya viene 🏃🎄** · carrusel · jueves 10:00 · alcance 0, puntaje 0
-- **Ella ya compró 🛍️… en el negocio que le contestó primero.** · imagen · jueves 14:00 · alcance 0, puntaje 0
+- **3 horas y 37 minutos ⏱️** · imagen · jueves 21:00 · alcance 0, puntaje 0
+- **Tu tienda abre a las 10. Tu cliente escribió a las 7 ☀️** · imagen · viernes 11:00 · alcance 0, puntaje 0
+- **Nadie:** · imagen · viernes 14:00 · alcance 0, puntaje 0
 
 ### Por formato
 | | posts | alcance prom. | puntaje prom. |
 |---|---|---|---|
-| reel | 163 | 17 | 0.3 |
-| carrusel | 44 | 1 | 0.0 |
-| imagen | 93 | 1 | 0.0 |
+| reel | 167 | 17 | 0.3 |
+| carrusel | 45 | 1 | 0.0 |
+| imagen | 96 | 1 | 0.0 |
 
 ### Por horario
 | | posts | alcance prom. | puntaje prom. |
 |---|---|---|---|
-| tarde (16–19) | 90 | 16 | 0.2 |
-| mediodía (12–15) | 90 | 9 | 0.1 |
-| mañana (6–11) | 111 | 7 | 0.2 |
-| noche (20–5) | 9 | 1 | 0.0 |
+| tarde (16–19) | 93 | 15 | 0.2 |
+| mediodía (12–15) | 92 | 9 | 0.1 |
+| mañana (6–11) | 113 | 7 | 0.2 |
+| noche (20–5) | 10 | 0 | 0.0 |
 
 ### Por día
 | | posts | alcance prom. | puntaje prom. |
 |---|---|---|---|
 | sábado | 35 | 15 | 0.1 |
 | domingo | 37 | 14 | 0.3 |
-| viernes | 42 | 10 | 0.2 |
-| jueves | 39 | 10 | 0.2 |
+| viernes | 46 | 11 | 0.3 |
 | lunes | 49 | 9 | 0.2 |
+| jueves | 43 | 9 | 0.1 |
 | miércoles | 49 | 7 | 0.1 |
 | martes | 49 | 7 | 0.0 |
 
