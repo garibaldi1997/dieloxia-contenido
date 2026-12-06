@@ -3694,5 +3694,85 @@
     "fecha": "2026-12-06",
     "unsplash": "3SBavF0odNw",
     "fotografo": "Tim Mossholder"
+  },
+  {
+    "huella": "5213955426a6173c",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-06-reel-historia-galletas",
+    "fecha": "2026-12-06",
+    "unsplash": "x-DlyZ-Sr4A",
+    "fotografo": "Julia Vivcharyk"
+  },
+  {
+    "huella": "bc9098808088f8d8",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-06-reel-historia-galletas",
+    "fecha": "2026-12-06",
+    "unsplash": "iM7N2IXNlCE",
+    "fotografo": "Good Faces"
+  },
+  {
+    "huella": "eccc384f7b634b98",
+    "archivo": "c.jpg",
+    "pieza": "2026-12-06-reel-historia-galletas",
+    "fecha": "2026-12-06",
+    "unsplash": "bbkqplzRVJw",
+    "fotografo": "Isabela Kronemberger"
+  },
+  {
+    "huella": "f7e6f6f383c95c34",
+    "archivo": "a_raw.jpg",
+    "pieza": "2026-12-06-reel-historia-computadoras",
+    "fecha": "2026-12-06",
+    "unsplash": "6RcDLyy0s1I",
+    "fotografo": "Samsung Memory"
+  },
+  {
+    "huella": "9a27b1d1e4e1fb35",
+    "archivo": "b_raw.jpg",
+    "pieza": "2026-12-06-reel-historia-computadoras",
+    "fecha": "2026-12-06",
+    "unsplash": "ujDTFimW2mE",
+    "fotografo": "Samsung Memory"
+  },
+  {
+    "huella": "4390a40793aeec1c",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-06-reel-historia-esquites",
+    "fecha": "2026-12-06",
+    "unsplash": "afdIRfiLXr8",
+    "fotografo": "Joshua Soliz"
+  },
+  {
+    "huella": "70b1f2e2f9383276",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-06-reel-historia-esquites",
+    "fecha": "2026-12-06",
+    "unsplash": "vhXte7wBkMc",
+    "fotografo": "Julio Lopez"
+  },
+  {
+    "huella": "9c96b78d9edacaf7",
+    "archivo": "a.jpg",
+    "pieza": "2026-12-06-reel-lista-clientes",
+    "fecha": "2026-12-06",
+    "unsplash": "RCCSWPnSbO4",
+    "fotografo": "Rachel Salles"
+  },
+  {
+    "huella": "50f0e086a4a8b874",
+    "archivo": "b.jpg",
+    "pieza": "2026-12-06-reel-lista-clientes",
+    "fecha": "2026-12-06",
+    "unsplash": "ADwvXtjEn8M",
+    "fotografo": "Matthew Stephenson"
+  },
+  {
+    "huella": "7a39b4d163ac63a7",
+    "archivo": "c.jpg",
+    "pieza": "2026-12-06-reel-lista-clientes",
+    "fecha": "2026-12-06",
+    "unsplash": "ophH3rBsQKc",
+    "fotografo": "Anastasiia Malai"
   }
 ]
