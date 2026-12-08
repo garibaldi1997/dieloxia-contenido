@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T21:30:07+00:00",
+  "actualizado": "2026-12-08T03:11:16+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -7130,7 +7130,7 @@
         "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 4
+        "views": 7
       },
       "facebook": {
         "reacciones": 0,
@@ -7379,12 +7379,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DglXBvNtioQ/",
-        "reach": 6,
+        "reach": 8,
         "saved": 0,
         "shares": 0,
-        "views": 7,
-        "ig_reels_avg_watch_time": 3897,
-        "ig_reels_video_view_total_time": 23382
+        "views": 9,
+        "ig_reels_avg_watch_time": 6358,
+        "ig_reels_video_view_total_time": 50870
       },
       "facebook": {
         "reacciones": 0,
@@ -7403,12 +7403,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DglhPwfJz7A/",
-        "reach": 18,
+        "reach": 20,
         "saved": 0,
         "shares": 0,
-        "views": 18,
-        "ig_reels_avg_watch_time": 2590,
-        "ig_reels_video_view_total_time": 46634
+        "views": 20,
+        "ig_reels_avg_watch_time": 2486,
+        "ig_reels_video_view_total_time": 49736
       },
       "facebook": {
         "reacciones": 0,
@@ -7427,12 +7427,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DglrkS6Ob4g/",
-        "reach": 56,
+        "reach": 60,
         "saved": 0,
         "shares": 0,
-        "views": 66,
-        "ig_reels_avg_watch_time": 9799,
-        "ig_reels_video_view_total_time": 548770
+        "views": 69,
+        "ig_reels_avg_watch_time": 9399,
+        "ig_reels_video_view_total_time": 554549
       },
       "facebook": {
         "reacciones": 0,
@@ -7451,10 +7451,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgnPJuBDXcb/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 4
       },
       "facebook": {
         "reacciones": 0,
@@ -7495,12 +7495,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dgnc7QriGay/",
-        "reach": 5,
+        "reach": 50,
         "saved": 0,
         "shares": 0,
-        "views": 9,
-        "ig_reels_avg_watch_time": 1901,
-        "ig_reels_video_view_total_time": 15212
+        "views": 65,
+        "ig_reels_avg_watch_time": 4464,
+        "ig_reels_video_view_total_time": 249995
       },
       "facebook": {
         "reacciones": 0,
@@ -7522,13 +7522,247 @@
         "reach": 0,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 1
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122123532309506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-06-reel-historia-computadoras": {
+      "tipo": "reel",
+      "fecha": "2026-12-06T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de computadoras hay 3 laptops esperando y 16 mensajes",
+      "instagram": {
+        "id": "18186351559426754",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dgn7vwAiX7u/",
+        "reach": 55,
+        "saved": 0,
+        "shares": 0,
+        "views": 57,
+        "ig_reels_avg_watch_time": 4289,
+        "ig_reels_video_view_total_time": 240195
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1913563343341054/"
+      }
+    },
+    "2026-12-06-reel-lista-clientes": {
+      "tipo": "reel",
+      "fecha": "2026-12-06T18:00:00-06:00",
+      "tema": "Domingo, 6 de la tarde. Los 5 clientes que le escriben a tu negocio en diciembre 📲",
+      "instagram": {
+        "id": "18135209473614594",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgoGJWbhlX2/",
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "views": 5,
+        "ig_reels_avg_watch_time": 4833,
+        "ig_reels_video_view_total_time": 19332
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1735540184859366/"
+      }
+    },
+    "2026-12-06-reel-historia-esquites": {
+      "tipo": "reel",
+      "fecha": "2026-12-06T19:30:00-06:00",
+      "tema": "Es domingo, 8 de la noche, y tu puesto de esquites ya tiene fila 🌽",
+      "instagram": {
+        "id": "18380360752215488",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgoQVfcBtWa/",
+        "reach": 61,
+        "saved": 0,
+        "shares": 0,
+        "views": 70,
+        "ig_reels_avg_watch_time": 4902,
+        "ig_reels_video_view_total_time": 303965
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1683502493437201/"
+      }
+    },
+    "2026-12-07-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-07T09:00:00-06:00",
+      "tema": "Diciembre tiene 5 días en que tu negocio cierra… y tu WhatsApp sigue sonando 🗓️",
+      "instagram": {
+        "id": "18106441109562921",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgptSMXD9Hv/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 4
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122123703393506678"
+      }
+    },
+    "2026-12-07-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-07T10:30:00-06:00",
+      "tema": "¿Ya contestaste los mensajes del domingo? 📲",
+      "instagram": {
+        "id": "17891211066491526",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dgp3U6-Ie78/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122123715297506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-07-reel-historia-perfumeria": {
+      "tipo": "reel",
+      "fecha": "2026-12-07T12:00:00-06:00",
+      "tema": "Es lunes, 12 del día, y en tu perfumería todos buscan el regalo de Navidad 🎁",
+      "instagram": {
+        "id": "17983490312918071",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgqBrnPgRlu/",
+        "reach": 29,
+        "saved": 0,
+        "shares": 0,
+        "views": 31,
+        "ig_reels_avg_watch_time": 6037,
+        "ig_reels_video_view_total_time": 175078
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/4501564136839960/"
+      }
+    },
+    "2026-12-07-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-07T14:00:00-06:00",
+      "tema": "Tu local se llena. Tu WhatsApp también 🛍️",
+      "instagram": {
+        "id": "18118344863616818",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgqPaXdFxhp/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122123756235506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-07-reel-historia-tapiceria": {
+      "tipo": "reel",
+      "fecha": "2026-12-07T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu tapicería hay 3 salas esperando… y 16 mensajes sin contestar",
+      "instagram": {
+        "id": "17929968186202341",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgqgnxaNC2O/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1165924966293021/"
+      }
+    },
+    "2026-12-07-reel-historia-libreria": {
+      "tipo": "reel",
+      "fecha": "2026-12-07T18:00:00-06:00",
+      "tema": "Es lunes, 9 de la noche, y tu librería ya cerró 🌙",
+      "instagram": {
+        "id": "17924492721244357",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dgqq2x1BqMc/",
+        "reach": 2,
+        "saved": 0,
+        "shares": 0,
+        "views": 6,
+        "ig_reels_avg_watch_time": 8921,
+        "ig_reels_video_view_total_time": 26763
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1182804171358540/"
+      }
+    },
+    "2026-12-07-reel-historia-churreria": {
+      "tipo": "reel",
+      "fecha": "2026-12-07T19:30:00-06:00",
+      "tema": "Es lunes, 8 de la noche, hace frío y tu churrería ya tiene fila ☕",
+      "instagram": {
+        "id": "18101194256404911",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dgq1K7lhEOH/",
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "views": 6,
+        "ig_reels_avg_watch_time": 2167,
+        "ig_reels_video_view_total_time": 10836
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1628621281924058/"
       }
     }
   }
