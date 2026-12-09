@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T03:11:16+00:00",
+  "actualizado": "2026-12-09T00:19:50+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -6641,10 +6641,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgaTtBjDrgM/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 2
       },
       "facebook": {
         "reacciones": 0,
@@ -6709,10 +6709,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/Dga5bfXiY7A/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 1
       },
       "facebook": {
         "reacciones": 0,
@@ -7289,10 +7289,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgklSWMDMHX/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 1
       },
       "facebook": {
         "reacciones": 0,
@@ -7616,7 +7616,7 @@
         "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 4
+        "views": 5
       },
       "facebook": {
         "reacciones": 0,
@@ -7657,12 +7657,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgqBrnPgRlu/",
-        "reach": 29,
+        "reach": 46,
         "saved": 0,
         "shares": 0,
-        "views": 31,
-        "ig_reels_avg_watch_time": 6037,
-        "ig_reels_video_view_total_time": 175078
+        "views": 52,
+        "ig_reels_avg_watch_time": 5507,
+        "ig_reels_video_view_total_time": 269871
       },
       "facebook": {
         "reacciones": 0,
@@ -7703,12 +7703,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgqgnxaNC2O/",
-        "reach": 0,
+        "reach": 7,
         "saved": 0,
         "shares": 0,
-        "views": 0,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "views": 11,
+        "ig_reels_avg_watch_time": 4181,
+        "ig_reels_video_view_total_time": 33454
       },
       "facebook": {
         "reacciones": 0,
@@ -7727,12 +7727,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dgqq2x1BqMc/",
-        "reach": 2,
+        "reach": 8,
         "saved": 0,
         "shares": 0,
-        "views": 6,
-        "ig_reels_avg_watch_time": 8921,
-        "ig_reels_video_view_total_time": 26763
+        "views": 18,
+        "ig_reels_avg_watch_time": 8377,
+        "ig_reels_video_view_total_time": 75394
       },
       "facebook": {
         "reacciones": 0,
@@ -7748,21 +7748,159 @@
       "instagram": {
         "id": "18101194256404911",
         "comments_count": 0,
-        "like_count": 0,
+        "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dgq1K7lhEOH/",
-        "reach": 3,
+        "reach": 41,
         "saved": 0,
         "shares": 0,
-        "views": 6,
-        "ig_reels_avg_watch_time": 2167,
-        "ig_reels_video_view_total_time": 10836
+        "views": 53,
+        "ig_reels_avg_watch_time": 6137,
+        "ig_reels_video_view_total_time": 276168
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1628621281924058/"
+      }
+    },
+    "2026-12-08-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-08T10:00:00-06:00",
+      "tema": "“Apártamelo, paso el viernes.” Y nunca pasó 📦",
+      "instagram": {
+        "id": "18110974727340403",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgsY1CkDhXT/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122123927613506678"
+      }
+    },
+    "2026-12-08-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-08T11:00:00-06:00",
+      "tema": "Antes del 24, revisa esto en el WhatsApp de tu negocio ✅",
+      "instagram": {
+        "id": "17895670737456656",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgsfmJfoSvJ/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122123938557506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-08-reel-historia-mariachi": {
+      "tipo": "reel",
+      "fecha": "2026-12-08T12:00:00-06:00",
+      "tema": "Es martes, 12 del día, y a tu mariachi ya le piden posadas para todo diciembre 🎺",
+      "instagram": {
+        "id": "18050775161830063",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgsmdlQhE1U/",
+        "reach": 77,
+        "saved": 0,
+        "shares": 0,
+        "views": 103,
+        "ig_reels_avg_watch_time": 7919,
+        "ig_reels_video_view_total_time": 617695
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1706901074376099/"
+      }
+    },
+    "2026-12-08-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-08T14:00:00-06:00",
+      "tema": "¿Qué te quita más ventas en diciembre? 🤔",
+      "instagram": {
+        "id": "17960201211309634",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dgs0OW1jlqn/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122123963181506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-08-reel-historia-electrodomesticos": {
+      "tipo": "reel",
+      "fecha": "2026-12-08T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de electrodomésticos hay 3 lavadoras esperando… y 16 ",
+      "instagram": {
+        "id": "18099120299667467",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgtFXAzNs1b/",
+        "reach": 2,
+        "saved": 0,
+        "shares": 0,
+        "views": 2,
+        "ig_reels_avg_watch_time": 3396,
+        "ig_reels_video_view_total_time": 6792
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1829112631637752/"
+      }
+    },
+    "2026-12-08-reel-historia-merceria": {
+      "tipo": "reel",
+      "fecha": "2026-12-08T18:00:00-06:00",
+      "tema": "Es martes, 6 de la tarde, y en tu mercería todas buscan listón y fieltro para la posada 🎀",
+      "instagram": {
+        "id": "18159700237544108",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgtPpvWhseB/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/29485161251132966/"
       }
     }
   }
