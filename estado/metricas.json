@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T04:36:00+00:00",
+  "actualizado": "2026-12-11T06:49:32+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -7981,12 +7981,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgvLWTUIyAl/",
-        "reach": 8,
+        "reach": 9,
         "saved": 0,
         "shares": 0,
-        "views": 10,
-        "ig_reels_avg_watch_time": 2225,
-        "ig_reels_video_view_total_time": 22256
+        "views": 11,
+        "ig_reels_avg_watch_time": 2160,
+        "ig_reels_video_view_total_time": 23763
       },
       "facebook": {
         "reacciones": 0,
@@ -8027,12 +8027,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgvqKrKvMUZ/",
-        "reach": 2,
+        "reach": 4,
         "saved": 0,
         "shares": 0,
-        "views": 3,
-        "ig_reels_avg_watch_time": 690,
-        "ig_reels_video_view_total_time": 1381
+        "views": 6,
+        "ig_reels_avg_watch_time": 2768,
+        "ig_reels_video_view_total_time": 11075
       },
       "facebook": {
         "reacciones": 0,
@@ -8051,12 +8051,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dgv-x-URxZ_/",
-        "reach": 6,
+        "reach": 45,
         "saved": 0,
         "shares": 0,
-        "views": 20,
-        "ig_reels_avg_watch_time": 5353,
-        "ig_reels_video_view_total_time": 37476
+        "views": 51,
+        "ig_reels_avg_watch_time": 3759,
+        "ig_reels_video_view_total_time": 172948
       },
       "facebook": {
         "reacciones": 0,
@@ -8075,18 +8075,180 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgwFukiSxr1/",
-        "reach": 9,
+        "reach": 52,
         "saved": 0,
         "shares": 0,
-        "views": 13,
-        "ig_reels_avg_watch_time": 6096,
-        "ig_reels_video_view_total_time": 36577
+        "views": 57,
+        "ig_reels_avg_watch_time": 5698,
+        "ig_reels_video_view_total_time": 290636
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1179784081469290/"
+      }
+    },
+    "2026-12-10-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-10T09:30:00-06:00",
+      "tema": "¿Mandas avisos por WhatsApp a tus clientes? 📢",
+      "instagram": {
+        "id": "17931407430442107",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dgxe8fBpaVg/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122124406203506678"
+      }
+    },
+    "2026-12-10-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-10T11:00:00-06:00",
+      "tema": "El martes 15 es la última quincena antes del 24 💸",
+      "instagram": {
+        "id": "18003165969028143",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DgxpMR6mE7E/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122124422127506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-10-reel-historia-sonido-posadas": {
+      "tipo": "reel",
+      "fecha": "2026-12-10T12:00:00-06:00",
+      "tema": "Es jueves, 12 del día, y a tu negocio de sonido ya le piden posadas para todo diciembre 🔊🎄",
+      "instagram": {
+        "id": "17928371406224192",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dgxv134gfiD/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 4,
+        "ig_reels_avg_watch_time": 752,
+        "ig_reels_video_view_total_time": 752
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1206648852045311/"
+      }
+    },
+    "2026-12-10-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-10T14:00:00-06:00",
+      "tema": "¿Tus respuestas por WhatsApp venden… o solo informan? 💬",
+      "instagram": {
+        "id": "18320837095304896",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dgx9zJCEeGT/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122124452391506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-10-reel-historia-hojalateria": {
+      "tipo": "reel",
+      "fecha": "2026-12-10T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de hojalatería hay 3 coches en pintura… y 16 mensajes",
+      "instagram": {
+        "id": "17922127689513659",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgyPANqBeDi/",
+        "reach": 15,
+        "saved": 0,
+        "shares": 0,
+        "views": 20,
+        "ig_reels_avg_watch_time": 9437,
+        "ig_reels_video_view_total_time": 151004
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1684258729724806/"
+      }
+    },
+    "2026-12-10-reel-historia-limpieza-salas": {
+      "tipo": "reel",
+      "fecha": "2026-12-10T17:30:00-06:00",
+      "tema": "Son las 5:30 y tu negocio de limpieza de salas tiene la agenda llena antes de Navidad… y 1",
+      "instagram": {
+        "id": "18040135154910325",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DgyV0-Oz2Uf/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1774578814669770/"
+      }
+    },
+    "2026-12-10-reel-historia-birrieria": {
+      "tipo": "reel",
+      "fecha": "2026-12-10T19:30:00-06:00",
+      "tema": "Es jueves, 8 de la noche, y tu birriería ya tiene fila… y llegan 20 pedidos por WhatsApp 🌮",
+      "instagram": {
+        "id": "17968948491209705",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dgyjj8tuxUg/",
+        "reach": 13,
+        "saved": 0,
+        "shares": 0,
+        "views": 18,
+        "ig_reels_avg_watch_time": 7571,
+        "ig_reels_video_view_total_time": 105996
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1730800375338224/"
       }
     }
   }
