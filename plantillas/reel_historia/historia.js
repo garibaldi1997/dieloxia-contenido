@@ -8,7 +8,7 @@ montar(v => {
   const Q = C.q.map(x => at(W, x[0], x[1] || 0));
   let h = FX.fondo(v);
   // 1 · gancho
-  if (v < tN + .3) h += foto(v, -1, tN + .3, P[C.f1], C.f1o || {}) + chip(v, -1, tN + .3, C.hora1)
+  if (v < tN + .3) h += foto(v, -1, tN + .3, P[C.f1], C.f1o || {}) + chip(v, -1, tN + .3, C.hora1, C.hookChipY ?? 250)
     + FX.glassType(v, 0, tN + .3, C.hook.glass, { y: C.hook.glassY ?? 960, size: C.hook.size ?? 200 })
     + `<div class="fx" style="opacity:${FX.ventana(v, -1, tN + .3)}"><div class="fx-ab fx-big" style="left:60px;right:60px;top:${C.hook.txtY ?? 1170}px;text-align:center;font-size:${C.hook.txtSize ?? 70}px;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.6);${up(v, .25, .4)}">${C.hook.txt}</div></div>`;
   // 2 · notificaciones que se acumulan
