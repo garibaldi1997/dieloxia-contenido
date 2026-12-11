@@ -73,7 +73,7 @@
     const txt = (opt.pre ?? '') + n.toLocaleString('es-MX') + (opt.suf ?? '');
     return `<div class="fx" style="opacity:${ventana(v, a, b)};transform:scale(${punch + (v - a) * .015})">
       <div class="fx-ab" style="left:60px;right:60px;top:${(opt.y ?? 760)}px;text-align:center"><span style="display:inline-block;border:4px solid ${opt.color ?? T.r};border-radius:26px;padding:18px 40px;font-weight:900;font-size:${opt.size ?? 150}px;letter-spacing:-.03em;color:#fff;box-shadow:0 0 70px ${(opt.color ?? T.r)}77;${pop(v, a, .35)}">${txt}</span></div>
-      <svg class="fx-ab" style="left:490px;top:${(opt.y ?? 760) + 300}px" width="100" height="100" viewBox="0 0 100 100"><circle cx="50" cy="50" r="22" fill="none" stroke="${opt.color ?? T.r}" stroke-width="4"/><path d="M50 10v22M50 68v22M10 50h22M68 50h22" stroke="${opt.color ?? T.r}" stroke-width="4"/></svg></div>`;
+      ${opt.mira === false ? '' : `<svg class="fx-ab" style="left:490px;top:${(opt.y ?? 760) + 300}px" width="100" height="100" viewBox="0 0 100 100"><circle cx="50" cy="50" r="22" fill="none" stroke="${opt.color ?? T.r}" stroke-width="4"/><path d="M50 10v22M50 68v22M10 50h22M68 50h22" stroke="${opt.color ?? T.r}" stroke-width="4"/></svg>`}</div>`;
   }
 
   // 5 · PHONE MOCKUP: celular con pantalla viva (contenido = función de v)
