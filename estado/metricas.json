@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T06:49:32+00:00",
+  "actualizado": "2026-12-12T06:48:55+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -7473,10 +7473,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgnWA9cjQFh/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 2
       },
       "facebook": {
         "reacciones": 0,
@@ -7940,7 +7940,7 @@
         "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 1
+        "views": 3
       },
       "facebook": {
         "reacciones": 0,
@@ -8005,10 +8005,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgvZATzGmEK/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 2
       },
       "facebook": {
         "reacciones": 0,
@@ -8099,10 +8099,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/Dgxe8fBpaVg/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 1
       },
       "facebook": {
         "reacciones": 0,
@@ -8121,10 +8121,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgxpMR6mE7E/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 2
       },
       "facebook": {
         "reacciones": 0,
@@ -8143,12 +8143,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dgxv134gfiD/",
-        "reach": 1,
+        "reach": 10,
         "saved": 0,
         "shares": 0,
-        "views": 4,
-        "ig_reels_avg_watch_time": 752,
-        "ig_reels_video_view_total_time": 752
+        "views": 15,
+        "ig_reels_avg_watch_time": 2344,
+        "ig_reels_video_view_total_time": 25792
       },
       "facebook": {
         "reacciones": 0,
@@ -8167,10 +8167,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/Dgx9zJCEeGT/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 1
       },
       "facebook": {
         "reacciones": 0,
@@ -8189,12 +8189,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgyPANqBeDi/",
-        "reach": 15,
+        "reach": 49,
         "saved": 0,
         "shares": 0,
-        "views": 20,
-        "ig_reels_avg_watch_time": 9437,
-        "ig_reels_video_view_total_time": 151004
+        "views": 52,
+        "ig_reels_avg_watch_time": 7928,
+        "ig_reels_video_view_total_time": 380574
       },
       "facebook": {
         "reacciones": 0,
@@ -8237,18 +8237,180 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dgyjj8tuxUg/",
-        "reach": 13,
+        "reach": 35,
         "saved": 0,
         "shares": 0,
-        "views": 18,
-        "ig_reels_avg_watch_time": 7571,
-        "ig_reels_video_view_total_time": 105996
+        "views": 40,
+        "ig_reels_avg_watch_time": 5549,
+        "ig_reels_video_view_total_time": 188695
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1730800375338224/"
+      }
+    },
+    "2026-12-11-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-11T09:00:00-06:00",
+      "tema": "“¿Me lo dejas más barato?” 🙏",
+      "instagram": {
+        "id": "18113511608238824",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg0AVq5DKyN/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122124661827506678"
+      }
+    },
+    "2026-12-11-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-11T10:30:00-06:00",
+      "tema": "En tu local, el precio está en el letrero. En tu WhatsApp, no 🌶️",
+      "instagram": {
+        "id": "18434161750148397",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg0Kj7YG1Zp/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 3
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122124680109506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-11-reel-historia-cremeria": {
+      "tipo": "reel",
+      "fecha": "2026-12-11T12:00:00-06:00",
+      "tema": "Es viernes, 12 del día, y a tu cremería ya le piden charolas para las posadas 🧀",
+      "instagram": {
+        "id": "18373760407246476",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg0U4CcidR9/",
+        "reach": 12,
+        "saved": 0,
+        "shares": 0,
+        "views": 14,
+        "ig_reels_avg_watch_time": 4645,
+        "ig_reels_video_view_total_time": 55751
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1815186119762528/"
+      }
+    },
+    "2026-12-11-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-11T15:00:00-06:00",
+      "tema": "Bingo del dueño de negocio, edición diciembre 🎯",
+      "instagram": {
+        "id": "18014184831005774",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg0phyrDFOm/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 1
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122124722307506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-11-reel-historia-autoelectrico": {
+      "tipo": "reel",
+      "fecha": "2026-12-11T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller eléctrico hay 3 coches que no arrancan 🔋",
+      "instagram": {
+        "id": "18119668079274761",
+        "comments_count": 0,
+        "like_count": 3,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg0zy2mIUMG/",
+        "reach": 87,
+        "saved": 0,
+        "shares": 0,
+        "views": 120,
+        "ig_reels_avg_watch_time": 13324,
+        "ig_reels_video_view_total_time": 1145939
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1892083715161939/"
+      }
+    },
+    "2026-12-11-reel-historia-antojitos": {
+      "tipo": "reel",
+      "fecha": "2026-12-11T19:30:00-06:00",
+      "tema": "Es viernes, 8 de la noche, y tu antojería ya tiene fila 🌮",
+      "instagram": {
+        "id": "18044391593850143",
+        "comments_count": 0,
+        "like_count": 2,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg1Iad6s9ro/",
+        "reach": 84,
+        "saved": 0,
+        "shares": 0,
+        "views": 106,
+        "ig_reels_avg_watch_time": 7510,
+        "ig_reels_video_view_total_time": 645864
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1897015671481545/"
+      }
+    },
+    "2026-12-11-reel-historia-floreria": {
+      "tipo": "reel",
+      "fecha": "2026-12-11T20:30:00-06:00",
+      "tema": "Son las 9 de la noche y tu florería ya cerró 🌹",
+      "instagram": {
+        "id": "18146264596714670",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg1POnJTY6z/",
+        "reach": 45,
+        "saved": 0,
+        "shares": 0,
+        "views": 50,
+        "ig_reels_avg_watch_time": 3896,
+        "ig_reels_video_view_total_time": 187048
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1832648671390760/"
       }
     }
   }
