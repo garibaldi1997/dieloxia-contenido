@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T06:48:55+00:00",
+  "actualizado": "2026-12-13T05:23:55+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -8305,12 +8305,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg0U4CcidR9/",
-        "reach": 12,
+        "reach": 28,
         "saved": 0,
         "shares": 0,
-        "views": 14,
-        "ig_reels_avg_watch_time": 4645,
-        "ig_reels_video_view_total_time": 55751
+        "views": 28,
+        "ig_reels_avg_watch_time": 5432,
+        "ig_reels_video_view_total_time": 146670
       },
       "facebook": {
         "reacciones": 0,
@@ -8329,10 +8329,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/Dg0phyrDFOm/",
-        "reach": 1,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
-        "views": 1
+        "views": 3
       },
       "facebook": {
         "reacciones": 0,
@@ -8351,12 +8351,12 @@
         "like_count": 3,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg0zy2mIUMG/",
-        "reach": 87,
+        "reach": 111,
         "saved": 0,
         "shares": 0,
-        "views": 120,
-        "ig_reels_avg_watch_time": 13324,
-        "ig_reels_video_view_total_time": 1145939
+        "views": 133,
+        "ig_reels_avg_watch_time": 11799,
+        "ig_reels_video_view_total_time": 1286185
       },
       "facebook": {
         "reacciones": 0,
@@ -8372,15 +8372,15 @@
       "instagram": {
         "id": "18044391593850143",
         "comments_count": 0,
-        "like_count": 2,
+        "like_count": 4,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg1Iad6s9ro/",
-        "reach": 84,
+        "reach": 98,
         "saved": 0,
         "shares": 0,
-        "views": 106,
-        "ig_reels_avg_watch_time": 7510,
-        "ig_reels_video_view_total_time": 645864
+        "views": 115,
+        "ig_reels_avg_watch_time": 7219,
+        "ig_reels_video_view_total_time": 729138
       },
       "facebook": {
         "reacciones": 0,
@@ -8399,18 +8399,180 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg1POnJTY6z/",
-        "reach": 45,
+        "reach": 71,
         "saved": 0,
         "shares": 0,
-        "views": 50,
-        "ig_reels_avg_watch_time": 3896,
-        "ig_reels_video_view_total_time": 187048
+        "views": 78,
+        "ig_reels_avg_watch_time": 5518,
+        "ig_reels_video_view_total_time": 413918
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1832648671390760/"
+      }
+    },
+    "2026-12-12-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-12T09:00:00-06:00",
+      "tema": "“¿Me mandas fotos?” 📸",
+      "instagram": {
+        "id": "17905653471609618",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg2lNLpDsFN/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122124887547506678"
+      }
+    },
+    "2026-12-12-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-12T10:30:00-06:00",
+      "tema": "Un platillo que espera se enfría. Un cliente que espera, también 🍽️",
+      "instagram": {
+        "id": "18426018820082112",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg2vV9IjIpA/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122124901533506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-12-reel-historia-panaderia": {
+      "tipo": "reel",
+      "fecha": "2026-12-12T12:00:00-06:00",
+      "tema": "Es 12 de diciembre, cerraste tu panadería… y tu WhatsApp ya tiene 23 mensajes 🥐",
+      "instagram": {
+        "id": "18104273342654188",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg25p5eAtVR/",
+        "reach": 51,
+        "saved": 0,
+        "shares": 0,
+        "views": 63,
+        "ig_reels_avg_watch_time": 5671,
+        "ig_reels_video_view_total_time": 311920
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1205294252012650/"
+      }
+    },
+    "2026-12-12-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-12T15:00:00-06:00",
+      "tema": "Opinión impopular: “ahorita te contesto” le cuesta más a tu negocio que cualquier descuent",
+      "instagram": {
+        "id": "17906546328457844",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg3OWCnE7w9/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 4
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122124938949506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-12-reel-historia-relojeria": {
+      "tipo": "reel",
+      "fecha": "2026-12-12T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu relojería hay 3 relojes esperando pila ⌚",
+      "instagram": {
+        "id": "18087262457765639",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg3Yi4CMFvK/",
+        "reach": 48,
+        "saved": 0,
+        "shares": 0,
+        "views": 49,
+        "ig_reels_avg_watch_time": 4653,
+        "ig_reels_video_view_total_time": 228025
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1435860024980304/"
+      }
+    },
+    "2026-12-12-reel-historia-cenaduria": {
+      "tipo": "reel",
+      "fecha": "2026-12-12T19:30:00-06:00",
+      "tema": "Es sábado, 8 de la noche, y tu cenaduría ya tiene fila 🌶️",
+      "instagram": {
+        "id": "18137519929689302",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg3tMRYp7ve/",
+        "reach": 11,
+        "saved": 0,
+        "shares": 0,
+        "views": 14,
+        "ig_reels_avg_watch_time": 1658,
+        "ig_reels_video_view_total_time": 18245
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2344832662915875/"
+      }
+    },
+    "2026-12-12-reel-historia-jugueteria": {
+      "tipo": "reel",
+      "fecha": "2026-12-12T20:30:00-06:00",
+      "tema": "Son las 9 de la noche y tu juguetería ya cerró 🌙",
+      "instagram": {
+        "id": "18130592645016850",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg30F6xtoDF/",
+        "reach": 64,
+        "saved": 0,
+        "shares": 0,
+        "views": 80,
+        "ig_reels_avg_watch_time": 8055,
+        "ig_reels_video_view_total_time": 507470
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1498255408591653/"
       }
     }
   }
