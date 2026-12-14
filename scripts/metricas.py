@@ -72,10 +72,26 @@ def fb_metricas(cuenta, post_id):
     raise ultimo
 
 
+def conservar_maximos(fila, previa):
+    """Meta a veces devuelve alcance/vistas en 0 de forma parcial (14/12/2026: el autoeléctrico
+    bajó de 111 a 0). Estos contadores son acumulados y no bajan: nos quedamos con el máximo medido."""
+    for red in ("instagram", "facebook"):
+        nueva, vieja = fila.get(red), previa.get(red)
+        if not isinstance(vieja, dict):
+            continue
+        if not isinstance(nueva, dict) or "error" in nueva:
+            fila[red] = vieja  # si hoy falló la lectura, no perder lo ya medido
+            continue
+        for k, v in vieja.items():
+            if isinstance(v, (int, float)) and not isinstance(v, bool) and isinstance(nueva.get(k, 0), (int, float)):
+                nueva[k] = max(v, nueva.get(k) or 0)
+
+
 def main():
     calendario = {e["id"]: e for e in p.cargar(p.CALENDARIO, [])}
     publicados = p.cargar(p.PUBLICADOS, {})
     _, cuentas = p.cargar_cuentas()
+    anteriores = p.cargar(METRICAS, {}).get("publicaciones", {})
     salida = {"actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"), "publicaciones": {}}
     for pid, redes in publicados.items():
         e = calendario.get(pid, {})
@@ -90,6 +106,7 @@ def main():
                 fila[red] = ig_metricas(cuenta, info["id"]) if red == "instagram" else fb_metricas(cuenta, info["id"])
             except p.ErrorMeta as err:
                 fila[red] = {"error": str(err)}
+        conservar_maximos(fila, anteriores.get(pid, {}))
         salida["publicaciones"][pid] = fila
         print(pid, json.dumps({k: v for k, v in fila.items() if k in ("instagram", "facebook")}, ensure_ascii=False))
     p.guardar(METRICAS, salida)
