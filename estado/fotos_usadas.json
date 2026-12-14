@@ -4510,5 +4510,21 @@
     "fecha": "2026-12-13",
     "unsplash": "pt3EBzQcxP0",
     "fotografo": "Polina Kuzovkova"
+  },
+  {
+    "huella": "3b69308a4e970369",
+    "archivo": "mesa.jpg",
+    "pieza": "2026-12-14-carrusel",
+    "fecha": "2026-12-14",
+    "unsplash": "UALNymlFeRo",
+    "fotografo": "David Goldman"
+  },
+  {
+    "huella": "30a960e2e4755272",
+    "archivo": "picado.jpg",
+    "pieza": "2026-12-14-post1",
+    "fecha": "2026-12-14",
+    "unsplash": "WmRduLhPu8Q",
+    "fotografo": "Ozy O"
   }
 ]
