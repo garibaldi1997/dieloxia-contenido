@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T06:49:17+00:00",
+  "actualizado": "2026-12-16T21:57:34+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -7775,10 +7775,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DgsY1CkDhXT/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 2
       },
       "facebook": {
         "reacciones": 0,
@@ -8953,12 +8953,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg-oHSnB3XD/",
-        "reach": 10,
+        "reach": 15,
         "saved": 0,
         "shares": 0,
-        "views": 10,
-        "ig_reels_avg_watch_time": 5069,
-        "ig_reels_video_view_total_time": 50697
+        "views": 16,
+        "ig_reels_avg_watch_time": 5243,
+        "ig_reels_video_view_total_time": 78656
       },
       "facebook": {
         "reacciones": 0,
@@ -8999,12 +8999,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg_G_YIoapd/",
-        "reach": 114,
+        "reach": 116,
         "saved": 0,
         "shares": 0,
-        "views": 130,
+        "views": 131,
         "ig_reels_avg_watch_time": 7774,
-        "ig_reels_video_view_total_time": 901874
+        "ig_reels_video_view_total_time": 902130
       },
       "facebook": {
         "reacciones": 0,
@@ -9020,15 +9020,15 @@
       "instagram": {
         "id": "17918223504571054",
         "comments_count": 0,
-        "like_count": 0,
+        "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg_bolMCZJX/",
-        "reach": 17,
+        "reach": 53,
         "saved": 0,
         "shares": 0,
-        "views": 19,
+        "views": 55,
         "ig_reels_avg_watch_time": 8167,
-        "ig_reels_video_view_total_time": 138845
+        "ig_reels_video_view_total_time": 388413
       },
       "facebook": {
         "reacciones": 0,
@@ -9047,18 +9047,84 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg_ib0iz4sp/",
-        "reach": 3,
+        "reach": 9,
         "saved": 0,
         "shares": 0,
-        "views": 3,
-        "ig_reels_avg_watch_time": 1303,
-        "ig_reels_video_view_total_time": 3911
+        "views": 9,
+        "ig_reels_avg_watch_time": 3532,
+        "ig_reels_video_view_total_time": 28258
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1705645837617725/"
+      }
+    },
+    "2026-12-16-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-16T10:00:00-06:00",
+      "tema": "¿Cuántas veces escribiste hoy tu horario? ⌨️",
+      "instagram": {
+        "id": "18104863019438831",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhA_MrUD-pg/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122125848435506678"
+      }
+    },
+    "2026-12-16-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-16T12:00:00-06:00",
+      "tema": "Esta noche tu cliente sale de posada 🎉",
+      "instagram": {
+        "id": "18223759342353954",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhBM5tGmumn/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 1
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122125870581506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-16-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-16T14:30:00-06:00",
+      "tema": "¿Cómo se ve el árbol de Navidad de tu negocio? 🎄",
+      "instagram": {
+        "id": "17999838132096864",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhBeMMQnbmc/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122125896801506678&set=a.122093668107506678&type=3"
       }
     }
   }

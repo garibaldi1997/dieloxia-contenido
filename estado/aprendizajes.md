@@ -1,5 +1,5 @@
 # Aprendizajes automáticos
-_Actualizado: 16/12/2026 00:59 CDMX · 381 posts con más de 24 h (historias excluidas)._
+_Actualizado: 16/12/2026 16:12 CDMX · 385 posts con más de 24 h (historias excluidas)._
 
 ## Seguidores
 - **dieloxia** (2026-12-16): Instagram 7 (+5 desde 2026-10-15), Facebook 0 (+0)
@@ -10,24 +10,24 @@ _Actualizado: 16/12/2026 00:59 CDMX · 381 posts con más de 24 h (historias exc
 - **Mientras tú dormías, tu asistente no 🌙** · reel · viernes 18:00 · alcance 126, vistas 136, guardados 1, compartidos 0, comentarios 0
 
 ## Peores 3 (no repetir ese gancho/formato/hora tal cual)
-- **“¿Hacen envíos?” 📦** · carrusel · domingo 9:00 · alcance 0, puntaje 0
-- **“¿Tienen lugar para 15?” 🎉** · carrusel · lunes 9:00 · alcance 0, puntaje 0
-- **El miércoles empiezan las posadas 🎉** · imagen · lunes 10:00 · alcance 0, puntaje 0
+- **Querido Santa: este año quiero un WhatsApp que no me haga perder ventas 🎁** · carrusel · martes 10:00 · alcance 0, puntaje 0
+- **Tu mostrador ya está listo para Navidad. ¿Tu WhatsApp también? 🎄** · imagen · martes 11:00 · alcance 0, puntaje 0
+- **Todo se decide en una estación 🚉** · imagen · martes 14:00 · alcance 0, puntaje 0
 
 ### Por formato
 | | posts | alcance prom. | puntaje prom. |
 |---|---|---|---|
-| reel | 210 | 24 | 0.3 |
-| carrusel | 55 | 1 | 0.0 |
-| imagen | 116 | 1 | 0.0 |
+| reel | 211 | 24 | 0.3 |
+| carrusel | 56 | 1 | 0.0 |
+| imagen | 118 | 1 | 0.0 |
 
 ### Por horario
 | | posts | alcance prom. | puntaje prom. |
 |---|---|---|---|
 | noche (20–5) | 15 | 26 | 0.1 |
 | tarde (16–19) | 121 | 22 | 0.3 |
-| mediodía (12–15) | 112 | 12 | 0.1 |
-| mañana (6–11) | 133 | 6 | 0.1 |
+| mediodía (12–15) | 114 | 12 | 0.1 |
+| mañana (6–11) | 135 | 6 | 0.1 |
 
 ### Por día
 | | posts | alcance prom. | puntaje prom. |
@@ -37,7 +37,7 @@ _Actualizado: 16/12/2026 00:59 CDMX · 381 posts con más de 24 h (historias exc
 | viernes | 56 | 17 | 0.3 |
 | jueves | 50 | 10 | 0.1 |
 | lunes | 63 | 10 | 0.2 |
-| martes | 56 | 9 | 0.1 |
+| martes | 60 | 9 | 0.1 |
 | miércoles | 56 | 8 | 0.1 |
 
 ## Reglas para el siguiente post
