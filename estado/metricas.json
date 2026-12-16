@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T11:00:32+00:00",
+  "actualizado": "2026-12-16T06:49:17+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -7265,12 +7265,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DgjG0PCBUxM/",
-        "reach": 5,
+        "reach": 6,
         "saved": 0,
         "shares": 0,
-        "views": 7,
-        "ig_reels_avg_watch_time": 1283,
-        "ig_reels_video_view_total_time": 10266
+        "views": 12,
+        "ig_reels_avg_watch_time": 1889,
+        "ig_reels_video_view_total_time": 17007
       },
       "facebook": {
         "reacciones": 0,
@@ -7333,12 +7333,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dgk4Cccyp-g/",
-        "reach": 24,
+        "reach": 25,
         "saved": 0,
         "shares": 0,
-        "views": 24,
-        "ig_reels_avg_watch_time": 1551,
-        "ig_reels_video_view_total_time": 37246
+        "views": 25,
+        "ig_reels_avg_watch_time": 1679,
+        "ig_reels_video_view_total_time": 41995
       },
       "facebook": {
         "reacciones": 0,
@@ -7403,7 +7403,7 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DglhPwfJz7A/",
-        "reach": 20,
+        "reach": 21,
         "saved": 0,
         "shares": 0,
         "views": 20,
@@ -8791,12 +8791,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg8DgOHh_rP/",
-        "reach": 0,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
-        "views": 0,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "views": 2,
+        "ig_reels_avg_watch_time": 599,
+        "ig_reels_video_view_total_time": 1198
       },
       "facebook": {
         "reacciones": 0,
@@ -8815,10 +8815,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/Dg8X3XOiYda/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 1
       },
       "facebook": {
         "reacciones": 0,
@@ -8861,12 +8861,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg82wZ-Bqah/",
-        "reach": 15,
+        "reach": 17,
         "saved": 0,
         "shares": 0,
-        "views": 21,
-        "ig_reels_avg_watch_time": 1073,
-        "ig_reels_video_view_total_time": 20395
+        "views": 23,
+        "ig_reels_avg_watch_time": 1113,
+        "ig_reels_video_view_total_time": 23383
       },
       "facebook": {
         "reacciones": 0,
@@ -8885,18 +8885,180 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg89upThohr/",
-        "reach": 16,
+        "reach": 39,
         "saved": 0,
         "shares": 0,
-        "views": 19,
-        "ig_reels_avg_watch_time": 3520,
-        "ig_reels_video_view_total_time": 63374
+        "views": 49,
+        "ig_reels_avg_watch_time": 6008,
+        "ig_reels_video_view_total_time": 264376
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1729905268664365/"
+      }
+    },
+    "2026-12-15-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-15T10:00:00-06:00",
+      "tema": "Querido Santa: este año quiero un WhatsApp que no me haga perder ventas 🎁",
+      "instagram": {
+        "id": "18654335626048002",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg-acH9FxcM/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122125631187506678"
+      }
+    },
+    "2026-12-15-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-15T11:00:00-06:00",
+      "tema": "Tu mostrador ya está listo para Navidad. ¿Tu WhatsApp también? 🎄",
+      "instagram": {
+        "id": "17974100997220241",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg-hVW1IInI/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122125640415506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-15-reel-historia-desechables": {
+      "tipo": "reel",
+      "fecha": "2026-12-15T12:00:00-06:00",
+      "tema": "Es martes, 12 del día, mañana empiezan las posadas… y tu tienda de desechables ya tiene 18",
+      "instagram": {
+        "id": "18024918359955001",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg-oHSnB3XD/",
+        "reach": 10,
+        "saved": 0,
+        "shares": 0,
+        "views": 10,
+        "ig_reels_avg_watch_time": 5069,
+        "ig_reels_video_view_total_time": 50697
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1153287944374085/"
+      }
+    },
+    "2026-12-15-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-15T14:30:00-06:00",
+      "tema": "Todo se decide en una estación 🚉",
+      "instagram": {
+        "id": "17984728944136453",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dg-5QBYF5yg/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122125665309506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-15-reel-historia-guitarras": {
+      "tipo": "reel",
+      "fecha": "2026-12-15T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller hay 3 guitarras esperando cuerdas 🎸",
+      "instagram": {
+        "id": "18111577922302284",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg_G_YIoapd/",
+        "reach": 114,
+        "saved": 0,
+        "shares": 0,
+        "views": 130,
+        "ig_reels_avg_watch_time": 7774,
+        "ig_reels_video_view_total_time": 901874
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1874583013854715/"
+      }
+    },
+    "2026-12-15-reel-historia-gorditas": {
+      "tipo": "reel",
+      "fecha": "2026-12-15T19:30:00-06:00",
+      "tema": "Es martes, 8 de la noche, y tu puesto de gorditas ya tiene fila 🫓",
+      "instagram": {
+        "id": "17918223504571054",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg_bolMCZJX/",
+        "reach": 17,
+        "saved": 0,
+        "shares": 0,
+        "views": 19,
+        "ig_reels_avg_watch_time": 8167,
+        "ig_reels_video_view_total_time": 138845
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1482000687354757/"
+      }
+    },
+    "2026-12-15-reel-historia-artesanias": {
+      "tipo": "reel",
+      "fecha": "2026-12-15T20:30:00-06:00",
+      "tema": "Son las 9 de la noche y tu tienda de artesanías ya cerró 🌙",
+      "instagram": {
+        "id": "18150887206588193",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dg_ib0iz4sp/",
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "views": 3,
+        "ig_reels_avg_watch_time": 1303,
+        "ig_reels_video_view_total_time": 3911
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1705645837617725/"
       }
     }
   }
