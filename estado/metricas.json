@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T21:57:34+00:00",
+  "actualizado": "2026-12-17T18:40:19+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -7778,7 +7778,7 @@
         "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 2
+        "views": 4
       },
       "facebook": {
         "reacciones": 0,
@@ -9023,12 +9023,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg_bolMCZJX/",
-        "reach": 53,
+        "reach": 69,
         "saved": 0,
         "shares": 0,
-        "views": 55,
+        "views": 73,
         "ig_reels_avg_watch_time": 8167,
-        "ig_reels_video_view_total_time": 388413
+        "ig_reels_video_view_total_time": 531991
       },
       "facebook": {
         "reacciones": 0,
@@ -9047,12 +9047,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dg_ib0iz4sp/",
-        "reach": 9,
+        "reach": 15,
         "saved": 0,
         "shares": 0,
-        "views": 9,
-        "ig_reels_avg_watch_time": 3532,
-        "ig_reels_video_view_total_time": 28258
+        "views": 19,
+        "ig_reels_avg_watch_time": 8112,
+        "ig_reels_video_view_total_time": 121689
       },
       "facebook": {
         "reacciones": 0,
@@ -9125,6 +9125,170 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122125896801506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-16-reel-historia-marcos": {
+      "tipo": "reel",
+      "fecha": "2026-12-16T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de marcos hay 3 cuadros esperando marco 🖼️",
+      "instagram": {
+        "id": "18122218196579922",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhBrxX7Bzuy/",
+        "reach": 5,
+        "saved": 0,
+        "shares": 0,
+        "views": 5,
+        "ig_reels_avg_watch_time": 2377,
+        "ig_reels_video_view_total_time": 11886
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1725437008994192/"
+      }
+    },
+    "2026-12-16-reel-historia-fruteria": {
+      "tipo": "reel",
+      "fecha": "2026-12-16T18:00:00-06:00",
+      "tema": "Es miércoles, 6 de la tarde, hoy es la primera posada… y tu frutería ya tiene 20 mensajes ",
+      "instagram": {
+        "id": "18215178949367399",
+        "comments_count": 0,
+        "like_count": 2,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhB2FTxR907/",
+        "reach": 99,
+        "saved": 0,
+        "shares": 0,
+        "views": 115,
+        "ig_reels_avg_watch_time": 6452,
+        "ig_reels_video_view_total_time": 638815
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1824229108798934/"
+      }
+    },
+    "2026-12-16-reel-historia-pambazos": {
+      "tipo": "reel",
+      "fecha": "2026-12-16T19:30:00-06:00",
+      "tema": "Es miércoles, 8 de la noche, y tu puesto de pambazos ya tiene fila 🌶️",
+      "instagram": {
+        "id": "18107448425400507",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhCAigRyVot/",
+        "reach": 97,
+        "saved": 0,
+        "shares": 0,
+        "views": 109,
+        "ig_reels_avg_watch_time": 6100,
+        "ig_reels_video_view_total_time": 603921
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1750972543313196/"
+      }
+    },
+    "2026-12-16-reel-historia-luces": {
+      "tipo": "reel",
+      "fecha": "2026-12-16T20:30:00-06:00",
+      "tema": "Son las 9 de la noche y tu tienda de luces navideñas ya cerró 🌙",
+      "instagram": {
+        "id": "18124346599757053",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhCHPmqA_pY/",
+        "reach": 6,
+        "saved": 0,
+        "shares": 0,
+        "views": 6,
+        "ig_reels_avg_watch_time": 2322,
+        "ig_reels_video_view_total_time": 13933
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1142011398468652/"
+      }
+    },
+    "2026-12-17-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-17T10:00:00-06:00",
+      "tema": "“¿Todavía alcanzo para el 24?” 🕐",
+      "instagram": {
+        "id": "18002719269048192",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhDkAarDloH/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122126088975506678"
+      }
+    },
+    "2026-12-17-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-17T11:00:00-06:00",
+      "tema": "La mesa del 24 se encarga esta semana 🎄",
+      "instagram": {
+        "id": "18108966968640654",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhDq0cfjGDy/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122126103831506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-17-reel-historia-pavos": {
+      "tipo": "reel",
+      "fecha": "2026-12-17T12:00:00-06:00",
+      "tema": "Es jueves, 12 del día, y a tu cocina ya le piden pavo para el 24 🦃",
+      "instagram": {
+        "id": "17961068922318818",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhDxwO1BtaU/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 1,
+        "ig_reels_avg_watch_time": 681,
+        "ig_reels_video_view_total_time": 681
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1537108521614658/"
       }
     }
   }
