@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T18:40:19+00:00",
+  "actualizado": "2026-12-18T18:24:38+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -9093,10 +9093,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DhBM5tGmumn/",
-        "reach": 1,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
-        "views": 1
+        "views": 3
       },
       "facebook": {
         "reacciones": 0,
@@ -9209,12 +9209,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhCHPmqA_pY/",
-        "reach": 6,
+        "reach": 8,
         "saved": 0,
         "shares": 0,
-        "views": 6,
-        "ig_reels_avg_watch_time": 2322,
-        "ig_reels_video_view_total_time": 13933
+        "views": 7,
+        "ig_reels_avg_watch_time": 2331,
+        "ig_reels_video_view_total_time": 16317
       },
       "facebook": {
         "reacciones": 0,
@@ -9255,10 +9255,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DhDq0cfjGDy/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 3
       },
       "facebook": {
         "reacciones": 0,
@@ -9277,18 +9277,180 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhDxwO1BtaU/",
-        "reach": 1,
+        "reach": 17,
         "saved": 0,
         "shares": 0,
-        "views": 1,
-        "ig_reels_avg_watch_time": 681,
-        "ig_reels_video_view_total_time": 681
+        "views": 18,
+        "ig_reels_avg_watch_time": 850,
+        "ig_reels_video_view_total_time": 14455
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1537108521614658/"
+      }
+    },
+    "2026-12-17-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-17T14:30:00-06:00",
+      "tema": "La postal que ningún negocio quiere recibir en Navidad 💌",
+      "instagram": {
+        "id": "18356950768282982",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhEC2ZxJVQL/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122126132283506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-17-reel-historia-consolas": {
+      "tipo": "reel",
+      "fecha": "2026-12-17T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de consolas hay 3 consolas esperando reparación 🎮",
+      "instagram": {
+        "id": "18062149580568994",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhEQlAGhjVB/",
+        "reach": 46,
+        "saved": 0,
+        "shares": 0,
+        "views": 46,
+        "ig_reels_avg_watch_time": 2568,
+        "ig_reels_video_view_total_time": 113017
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1021405137231492/"
+      }
+    },
+    "2026-12-17-reel-historia-bunuelos": {
+      "tipo": "reel",
+      "fecha": "2026-12-17T19:30:00-06:00",
+      "tema": "Es jueves, 8 de la noche, y tu puesto de buñuelos ya tiene fila 🎄",
+      "instagram": {
+        "id": "18102688661670194",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhElMBzBub_/",
+        "reach": 67,
+        "saved": 0,
+        "shares": 0,
+        "views": 80,
+        "ig_reels_avg_watch_time": 5180,
+        "ig_reels_video_view_total_time": 352247
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1588910073269026/"
+      }
+    },
+    "2026-12-17-reel-historia-cosmeticos": {
+      "tipo": "reel",
+      "fecha": "2026-12-17T20:30:00-06:00",
+      "tema": "Son las 9 de la noche y tu tienda de cosméticos ya cerró 🌙",
+      "instagram": {
+        "id": "17923195122537102",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhEsH2Btt1D/",
+        "reach": 11,
+        "saved": 0,
+        "shares": 0,
+        "views": 12,
+        "ig_reels_avg_watch_time": 4205,
+        "ig_reels_video_view_total_time": 46257
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1714810763511253/"
+      }
+    },
+    "2026-12-18-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-18T09:30:00-06:00",
+      "tema": "Te compró en diciembre. ¿Te vuelve a comprar en enero? 🎁",
+      "instagram": {
+        "id": "18114766751180675",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhGFYJViYuR/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122126294871506678"
+      }
+    },
+    "2026-12-18-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-18T10:45:00-06:00",
+      "tema": "Ya cobró su aguinaldo. Hoy sale a comprar 🛍️",
+      "instagram": {
+        "id": "18126302939045583",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhGN4IDGo72/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122126309025506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-18-reel-historia-bolsas": {
+      "tipo": "reel",
+      "fecha": "2026-12-18T12:00:00-06:00",
+      "tema": "Es viernes, 12 del día, cerraste tu tienda de bolsas por el convivio… y tu WhatsApp ya tie",
+      "instagram": {
+        "id": "18099806819171086",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhGWm0Ug-KD/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1171216468723109/"
       }
     }
   }
