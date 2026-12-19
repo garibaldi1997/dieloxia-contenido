@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T18:24:38+00:00",
+  "actualizado": "2026-12-19T17:55:38+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -8747,10 +8747,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/Dg7yMAoDRN3/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 2
       },
       "facebook": {
         "reacciones": 0,
@@ -9323,12 +9323,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhEQlAGhjVB/",
-        "reach": 46,
+        "reach": 47,
         "saved": 0,
         "shares": 0,
-        "views": 46,
-        "ig_reels_avg_watch_time": 2568,
-        "ig_reels_video_view_total_time": 113017
+        "views": 47,
+        "ig_reels_avg_watch_time": 2569,
+        "ig_reels_video_view_total_time": 115638
       },
       "facebook": {
         "reacciones": 0,
@@ -9347,12 +9347,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhElMBzBub_/",
-        "reach": 67,
+        "reach": 71,
         "saved": 0,
         "shares": 0,
-        "views": 80,
+        "views": 85,
         "ig_reels_avg_watch_time": 5180,
-        "ig_reels_video_view_total_time": 352247
+        "ig_reels_video_view_total_time": 367226
       },
       "facebook": {
         "reacciones": 0,
@@ -9439,18 +9439,156 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhGWm0Ug-KD/",
-        "reach": 0,
+        "reach": 4,
         "saved": 0,
         "shares": 0,
-        "views": 0,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "views": 5,
+        "ig_reels_avg_watch_time": 4268,
+        "ig_reels_video_view_total_time": 17072
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1171216468723109/"
+      }
+    },
+    "2026-12-18-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-18T14:30:00-06:00",
+      "tema": "La lotería del WhatsApp de tu negocio 🎴",
+      "instagram": {
+        "id": "17998809681060440",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhGnrdpEfMm/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122126345271506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-18-reel-historia-radiadores": {
+      "tipo": "reel",
+      "fecha": "2026-12-18T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de radiadores hay 3 coches calentándose 🚗",
+      "instagram": {
+        "id": "17965317486011515",
+        "comments_count": 0,
+        "like_count": 2,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhG1X7EM9M3/",
+        "reach": 113,
+        "saved": 0,
+        "shares": 0,
+        "views": 129,
+        "ig_reels_avg_watch_time": 6761,
+        "ig_reels_video_view_total_time": 764031
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1727461148872171/"
+      }
+    },
+    "2026-12-18-reel-historia-sueteres": {
+      "tipo": "reel",
+      "fecha": "2026-12-18T18:00:00-06:00",
+      "tema": "Es viernes, 6 de la tarde, hoy es la posada de la oficina… y tu tienda de suéteres navideñ",
+      "instagram": {
+        "id": "17933546079181886",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhG_sM7BwJf/",
+        "reach": 9,
+        "saved": 0,
+        "shares": 0,
+        "views": 9,
+        "ig_reels_avg_watch_time": 957,
+        "ig_reels_video_view_total_time": 8618
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1484898479805019/"
+      }
+    },
+    "2026-12-18-reel-historia-flautas": {
+      "tipo": "reel",
+      "fecha": "2026-12-18T19:30:00-06:00",
+      "tema": "Es viernes, 8 de la noche, y tu puesto de flautas ya tiene fila 🌮",
+      "instagram": {
+        "id": "18128289916911021",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhHJ-WvyoPl/",
+        "reach": 47,
+        "saved": 0,
+        "shares": 0,
+        "views": 53,
+        "ig_reels_avg_watch_time": 5502,
+        "ig_reels_video_view_total_time": 247620
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1142949762108168/"
+      }
+    },
+    "2026-12-19-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-19T09:30:00-06:00",
+      "tema": "Esta semana te van a preguntar lo mismo una y otra vez 🎄",
+      "instagram": {
+        "id": "18064757327803672",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhIqMByHGm7/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122126507247506678"
+      }
+    },
+    "2026-12-19-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-19T10:45:00-06:00",
+      "tema": "Hoy tu local se llena. Tu WhatsApp, también 🎄",
+      "instagram": {
+        "id": "18075437414603511",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhIyr0QDWR1/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122126518557506678&set=a.122093668107506678&type=3"
       }
     }
   }
