@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T17:57:57+00:00",
+  "actualizado": "2026-12-21T21:52:37+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -8747,10 +8747,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/Dg7yMAoDRN3/",
-        "reach": 1,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
-        "views": 2
+        "views": 5
       },
       "facebook": {
         "reacciones": 0,
@@ -9671,12 +9671,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhJkegKywkO/",
-        "reach": 47,
+        "reach": 51,
         "saved": 0,
         "shares": 0,
-        "views": 54,
-        "ig_reels_avg_watch_time": 5909,
-        "ig_reels_video_view_total_time": 289563
+        "views": 59,
+        "ig_reels_avg_watch_time": 6145,
+        "ig_reels_video_view_total_time": 325711
       },
       "facebook": {
         "reacciones": 0,
@@ -9719,10 +9719,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DhLSZIPHJZP/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 2
       },
       "facebook": {
         "reacciones": 0,
@@ -9751,6 +9751,214 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122126721111506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-20-reel-historia-bicicletas": {
+      "tipo": "reel",
+      "fecha": "2026-12-20T12:00:00-06:00",
+      "tema": "Es domingo, 12 del día, tu tienda de bicicletas está cerrada… y tu WhatsApp ya tiene 23 me",
+      "instagram": {
+        "id": "18484710532187891",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhLg6knNP1n/",
+        "reach": 89,
+        "saved": 0,
+        "shares": 0,
+        "views": 102,
+        "ig_reels_avg_watch_time": 7317,
+        "ig_reels_video_view_total_time": 651242
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1473164991100527/"
+      }
+    },
+    "2026-12-20-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-20T14:30:00-06:00",
+      "tema": "Pronóstico del WhatsApp de tu negocio para esta semana 🌪️",
+      "instagram": {
+        "id": "18144992602712915",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhLxTI0Hweb/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122126747115506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-20-reel-historia-frenos": {
+      "tipo": "reel",
+      "fecha": "2026-12-20T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de frenos hay 3 coches esperando… y 16 mensajes sin c",
+      "instagram": {
+        "id": "18654820174036371",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhL-_QLijv2/",
+        "reach": 77,
+        "saved": 0,
+        "shares": 0,
+        "views": 86,
+        "ig_reels_avg_watch_time": 6046,
+        "ig_reels_video_view_total_time": 453505
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1639594341303317/"
+      }
+    },
+    "2026-12-20-reel-historia-joyeria": {
+      "tipo": "reel",
+      "fecha": "2026-12-20T18:00:00-06:00",
+      "tema": "Es domingo, 6 de la tarde, hoy es el último día para pagar el aguinaldo… y tu joyería ya t",
+      "instagram": {
+        "id": "18164691619511960",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhMJRsjzU-k/",
+        "reach": 19,
+        "saved": 0,
+        "shares": 0,
+        "views": 21,
+        "ig_reels_avg_watch_time": 2223,
+        "ig_reels_video_view_total_time": 46691
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1804333747311899/"
+      }
+    },
+    "2026-12-20-reel-historia-cafe-olla": {
+      "tipo": "reel",
+      "fecha": "2026-12-20T19:30:00-06:00",
+      "tema": "Es domingo, 8 de la noche, hace frío… y tu puesto de café de olla y pan ya tiene fila ☕",
+      "instagram": {
+        "id": "18123343996998951",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhMTlWSSQD0/",
+        "reach": 76,
+        "saved": 0,
+        "shares": 0,
+        "views": 84,
+        "ig_reels_avg_watch_time": 4150,
+        "ig_reels_video_view_total_time": 315444
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2578020589354619/"
+      }
+    },
+    "2026-12-21-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-21T10:00:00-06:00",
+      "tema": "“¿Precio?” 🤔",
+      "instagram": {
+        "id": "18149299201591722",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhN3UWzD65d/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122126927691506678"
+      }
+    },
+    "2026-12-21-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-21T11:00:00-06:00",
+      "tema": "Hoy oscurece a las 6. Tu cliente escribe hasta las 11 🌙",
+      "instagram": {
+        "id": "17978330943187428",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhN-C6OgHWE/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122126938515506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-21-reel-historia-chocolateria": {
+      "tipo": "reel",
+      "fecha": "2026-12-21T12:00:00-06:00",
+      "tema": "Es lunes, 12 del día, saliste a recoger cacao para tu chocolatería… y tu WhatsApp ya tiene",
+      "instagram": {
+        "id": "17906987283377932",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhOE9SnhBgX/",
+        "reach": 6,
+        "saved": 0,
+        "shares": 0,
+        "views": 9,
+        "ig_reels_avg_watch_time": 8288,
+        "ig_reels_video_view_total_time": 49728
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1939461800374033/"
+      }
+    },
+    "2026-12-21-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-21T14:30:00-06:00",
+      "tema": "IN y OUT 2027 en el WhatsApp de tu negocio ✅🚫",
+      "instagram": {
+        "id": "18123596926972750",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhOWDs5GvG3/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122126971413506678&set=a.122093668107506678&type=3"
       }
     }
   }
