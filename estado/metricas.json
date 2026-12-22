@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T21:52:37+00:00",
+  "actualizado": "2026-12-22T20:02:44+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -9601,7 +9601,7 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhI71lvB9HO/",
-        "reach": 47,
+        "reach": 48,
         "saved": 0,
         "shares": 0,
         "views": 48,
@@ -9763,7 +9763,7 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhLg6knNP1n/",
-        "reach": 89,
+        "reach": 90,
         "saved": 0,
         "shares": 0,
         "views": 102,
@@ -9809,12 +9809,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhL-_QLijv2/",
-        "reach": 77,
+        "reach": 79,
         "saved": 0,
         "shares": 0,
         "views": 86,
         "ig_reels_avg_watch_time": 6046,
-        "ig_reels_video_view_total_time": 453505
+        "ig_reels_video_view_total_time": 456022
       },
       "facebook": {
         "reacciones": 0,
@@ -9857,12 +9857,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhMTlWSSQD0/",
-        "reach": 76,
+        "reach": 95,
         "saved": 0,
         "shares": 0,
-        "views": 84,
+        "views": 102,
         "ig_reels_avg_watch_time": 4150,
-        "ig_reels_video_view_total_time": 315444
+        "ig_reels_video_view_total_time": 356574
       },
       "facebook": {
         "reacciones": 0,
@@ -9925,12 +9925,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhOE9SnhBgX/",
-        "reach": 6,
+        "reach": 29,
         "saved": 0,
         "shares": 0,
-        "views": 9,
+        "views": 34,
         "ig_reels_avg_watch_time": 8288,
-        "ig_reels_video_view_total_time": 49728
+        "ig_reels_video_view_total_time": 116644
       },
       "facebook": {
         "reacciones": 0,
@@ -9949,6 +9949,100 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DhOWDs5GvG3/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 2
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122126971413506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-21-reel-historia-taller-pantallas": {
+      "tipo": "reel",
+      "fecha": "2026-12-21T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de pantallas hay 3 teles esperando… y 16 mensajes sin",
+      "instagram": {
+        "id": "18116563835636531",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhOj6aCx9jo/",
+        "reach": 37,
+        "saved": 0,
+        "shares": 0,
+        "views": 44,
+        "ig_reels_avg_watch_time": 5051,
+        "ig_reels_video_view_total_time": 186888
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1877882783246057/"
+      }
+    },
+    "2026-12-21-reel-historia-blancos": {
+      "tipo": "reel",
+      "fecha": "2026-12-21T18:00:00-06:00",
+      "tema": "Es lunes, 6 de la tarde, hoy es la noche más larga del año, hace frío… y tu tienda de blan",
+      "instagram": {
+        "id": "18170072122493311",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhOuLi-qE06/",
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "views": 4,
+        "ig_reels_avg_watch_time": 3516,
+        "ig_reels_video_view_total_time": 14064
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1828918548362492/"
+      }
+    },
+    "2026-12-21-reel-historia-pizzeria": {
+      "tipo": "reel",
+      "fecha": "2026-12-21T19:30:00-06:00",
+      "tema": "Es lunes, 8 de la noche, hace frío, nadie quiere cocinar… y tu pizzería ya tiene fila 🍕",
+      "instagram": {
+        "id": "18158462221539205",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhO4Y3YhNg-/",
+        "reach": 38,
+        "saved": 0,
+        "shares": 0,
+        "views": 47,
+        "ig_reels_avg_watch_time": 12264,
+        "ig_reels_video_view_total_time": 478311
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2365887910937081/"
+      }
+    },
+    "2026-12-22-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-22T10:00:00-06:00",
+      "tema": "“Me regalaron esto y no me quedó… ¿me lo cambias?” 🎁",
+      "instagram": {
+        "id": "18071325179630513",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhQcFWoDeS5/",
         "reach": 0,
         "saved": 0,
         "shares": 0,
@@ -9958,7 +10052,53 @@
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
-        "permalink": "https://www.facebook.com/photo.php?fbid=122126971413506678&set=a.122093668107506678&type=3"
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122127145533506678"
+      }
+    },
+    "2026-12-22-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-22T11:00:00-06:00",
+      "tema": "Este regalo se compró el 22 a las 11 de la noche 🎁",
+      "instagram": {
+        "id": "18151373203698682",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhQinXsCay1/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122127153771506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-22-reel-historia-velas": {
+      "tipo": "reel",
+      "fecha": "2026-12-22T12:00:00-06:00",
+      "tema": "Es martes, 12 del día, saliste a entregar pedidos… y tu tienda de velas ya tiene 20 mensaj",
+      "instagram": {
+        "id": "17906491206386179",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhQps56hZum/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/3001972850163545/"
       }
     }
   }
