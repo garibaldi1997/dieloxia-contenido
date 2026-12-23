@@ -451,3 +451,13 @@ Garibaldi: "variable los videos para todo tipo de negocio".
 - Etiquetas con marca en una foto: el filtro de mediana sobre la etiqueta la deja lisa y natural (mejor que el desenfoque); sobre papel kraft se puede reescribir encima ("Para mamá").
 - Pide las fotos horizontales a `w=2900` para reels: a 1800 px se amplían al recortar a vertical.
 - Fotógrafos usados hoy: devn (artesano con máquina de coser), Ozra Zamani (velas), Fumiaki Hayashi (cocina japonesa de noche), Pylyp Sukhenko (cocinero), Anita Austvika y Juliana Malta (regalos).
+
+## 2026-12-23 · Métricas y cuidados técnicos
+- Métricas al 22/12 (medidas 14:02 CDMX): lo mejor del 21/12 (lunes) fue pizzería 19:30 (alcance 38, 47 vistas, 12.3 s de visualización, Jorge) y taller de pantallas 16:30 (37, Jorge); chocolatería 12:00 = 29 (Dalia) y tienda de blancos 18:00 = 4 (Dalia); carrusel 0 y posts 0–1. Los reels del 22/12 salieron después de la medición: sin datos. Seguidores: 8, sin cambio. Las 7 piezas del 22/12 se publicaron sin errores.
+- El 18:00 con Dalia lleva 9, 19 y 4 (con Jorge: frutería 99). Hoy se prueba una vez más con un giro de máxima urgencia (cenas de Nochebuena); si queda bajo 20, desde mañana el 18:00 va con Jorge y el orden de voces pasa a Jorge 12:00, Dalia 16:30 o 19:30.
+- Hoy (miércoles, víspera de Nochebuena): tienda de maletas 12:00 (Dalia, comentarios), taller de cámaras 16:30 (Jorge, compartir), cenas para llevar 18:00 (Dalia, guardar) y burritos 19:30 (Jorge, seguir). Carrusel CLARO "No les mandes esto mañana" (5 felicitaciones para copiar) 10:00; posts 11:00 (foto de mesa, "Mañana a las 9 vas a estar aquí", dieloxia.com) y 14:30 (formato nuevo "boleta de calificaciones 2026", comentarios).
+- `make_reel.py` se puede partir en dos procesos por reel (rango de cuadros por variable de entorno y luego codificar): dos reels a la vez usan los 4 núcleos.
+- El cuello de botella fue la acción de voz (~3 min): empuja los guiones lo antes posible y haz carrusel y posts mientras tanto.
+- En `historia.js`, cuando la cara ocupa el centro baja todo el gancho: `glassY` 1080, `txtY` 1260 (dos líneas, `txtSize` 62) y `subY` 1470. En `bed_auto.py` y en `q`, 'pedido' también coincide con 'pedidos': usa otra palabra ('viene').
+- LinkedIn sigue sin token en el repo: los `texto_linkedin` quedan listos, pero nadie los publica.
+- Fotógrafos nuevos usados: tommao wang (técnico de cámaras), Rendy Novantino (puesto de noche con asador), Alexander Mass (cocinera de espaldas), Jed Owen (cena navideña), Markus Spiske (maletas), Ryan Porter (manos al volante).
