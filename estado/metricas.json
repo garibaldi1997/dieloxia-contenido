@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T19:42:10+00:00",
+  "actualizado": "2026-12-24T19:40:12+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -10157,12 +10157,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhRSvOuxCBo/",
-        "reach": 12,
+        "reach": 13,
         "saved": 0,
         "shares": 0,
-        "views": 14,
+        "views": 15,
         "ig_reels_avg_watch_time": 4163,
-        "ig_reels_video_view_total_time": 58284
+        "ig_reels_video_view_total_time": 60362
       },
       "facebook": {
         "reacciones": 0,
@@ -10205,10 +10205,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DhTAtm6j2FF/",
-        "reach": 0,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 9
       },
       "facebook": {
         "reacciones": 0,
@@ -10261,6 +10261,168 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/3123508304660318/"
+      }
+    },
+    "2026-12-23-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-23T14:30:00-06:00",
+      "tema": "Boleta de calificaciones 2026: el WhatsApp de tu negocio 📝",
+      "instagram": {
+        "id": "18156879184516241",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhTfauOCQ3E/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122127425481506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-23-reel-historia-taller-camaras": {
+      "tipo": "reel",
+      "fecha": "2026-12-23T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de cámaras hay 3 cámaras esperando… y 16 mensajes sin",
+      "instagram": {
+        "id": "18142748863653161",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhTtN4LM_9H/",
+        "reach": 26,
+        "saved": 0,
+        "shares": 0,
+        "views": 27,
+        "ig_reels_avg_watch_time": 5413,
+        "ig_reels_video_view_total_time": 146151
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1158039316824010/"
+      }
+    },
+    "2026-12-23-reel-historia-cenas-navidenas": {
+      "tipo": "reel",
+      "fecha": "2026-12-23T18:00:00-06:00",
+      "tema": "Es miércoles, 6 de la tarde, mañana es Nochebuena… y tu cocina de cenas para llevar ya tie",
+      "instagram": {
+        "id": "18226670704347274",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhT3j_shUqA/",
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "views": 6,
+        "ig_reels_avg_watch_time": 11817,
+        "ig_reels_video_view_total_time": 47268
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1490887369892083/"
+      }
+    },
+    "2026-12-23-reel-historia-burritos": {
+      "tipo": "reel",
+      "fecha": "2026-12-23T19:30:00-06:00",
+      "tema": "Es miércoles, 8 de la noche, hace frío… y tu puesto de burritos ya tiene fila 🌯",
+      "instagram": {
+        "id": "18087549263409785",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhUB6GaSmj5/",
+        "reach": 34,
+        "saved": 0,
+        "shares": 0,
+        "views": 36,
+        "ig_reels_avg_watch_time": 3465,
+        "ig_reels_video_view_total_time": 114350
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1188335386929889/"
+      }
+    },
+    "2026-12-24-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-24T10:00:00-06:00",
+      "tema": "47 mensajes al volver de Navidad. ¿A quién le contestas primero? 📲",
+      "instagram": {
+        "id": "18410001316202003",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhVliSMjxNC/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122127617187506678"
+      }
+    },
+    "2026-12-24-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-24T11:00:00-06:00",
+      "tema": "Hoy en la noche, el celular va boca abajo 🕯️",
+      "instagram": {
+        "id": "18084811700399180",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhVsMJBoLP2/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122127623727506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-24-reel-historia-sombrereria": {
+      "tipo": "reel",
+      "fecha": "2026-12-24T12:00:00-06:00",
+      "tema": "Es Nochebuena, 12 del día, cerraste temprano tu sombrerería… y tu WhatsApp ya tiene 20 men",
+      "instagram": {
+        "id": "17921146845555273",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhVzEyVhmmj/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 1,
+        "ig_reels_avg_watch_time": 3523,
+        "ig_reels_video_view_total_time": 3523
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1040951915100173/"
       }
     }
   }
