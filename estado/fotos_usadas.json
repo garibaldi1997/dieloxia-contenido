@@ -5657,5 +5657,19 @@
     "pieza": "2026-12-24-post1",
     "fecha": "2026-12-24",
     "unsplash": "photo-1482517967863-00e15c9b44be"
+  },
+  {
+    "huella": "dcecb672736c70b2",
+    "archivo": "carrusel_lista.jpg",
+    "pieza": "2026-12-25-carrusel",
+    "fecha": "2026-12-25",
+    "unsplash": "photo-1484480974693-6ca0a78fb36b"
+  },
+  {
+    "huella": "4232b0f090e0e0e0",
+    "archivo": "post1_tel.jpg",
+    "pieza": "2026-12-25-post1",
+    "fecha": "2026-12-25",
+    "unsplash": "photo-1520923642038-b4259acecbd7"
   }
 ]
