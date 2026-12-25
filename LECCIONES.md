@@ -469,3 +469,11 @@ Garibaldi: "variable los videos para todo tipo de negocio".
 - Llevado a la plantilla `historia.js`: el celular de la lista sube a y=510, el contador a y=345 y los subtítulos a y=1490 para que no toquen el borde del celular.
 - Ganchos de dos líneas: con más de 20 caracteres por línea usa `txtSize` 53–58 para quedar dentro de x 90–950. El emoji 🍽️ no se dibuja en el chat (sale un hueco).
 - Guiones de 74–85 palabras = 33.1–35.1 s (SPEED 1.15–1.20); los 4 reels en paralelo tardaron ~7 min y quedaron en 29.3–29.7 s.
+
+## 2026-12-25 · Métricas y cuidados técnicos
+- Métricas (última medición: 24/12 13:40 CDMX; los reels del 24/12 de la tarde salieron después): del 23/12, burritos 19:30 = 34 (Jorge) y taller de cámaras 16:30 = 26 (Jorge); cenas navideñas 18:00 = 3 (Dalia) y maletas 12:00 = 0; carrusel 2 y posts 0. Del 24/12 solo hay datos parciales (sombrerería 12:00 = 0). Seguidores: 8, sin cambio. Las 7 piezas del 24/12 se publicaron sin errores.
+- Se aplicó la regla del 18:00 (Dalia quedó en 3, bajo 20): se quitó esa franja. No pasó a Jorge porque quedaría pegado al taller de las 16:30, también con Jorge. El 12:00 (6, 0 y 0 en tres días) se movió a las 13:00. Hoy: 13:00 Dalia, 16:30 Jorge, 19:30 Dalia, 20:45 Jorge. Si el 13:00 queda bajo 10, cambiarlo a estructura de taller o de comida.
+- Hoy (viernes, Navidad): cabañas para Año Nuevo 13:00 (Dalia, comentarios), servicio de grúas 16:30 (Jorge, compartir; estructura de talleres), costillas "ya nadie quiere recalentado" 19:30 (Dalia, guardar) y pensión para mascotas "ya cerró" 20:45 (Jorge, seguir). Carrusel "Antes del 31, limpia estas 6 cosas de tu WhatsApp" 10:00 (guardar); posts 11:15 (foto-objeto de teléfono antiguo, dieloxia.com) y 14:30 (formato nuevo "recalentado": recipientes con etiqueta, seguir).
+- El conector de Unsplash siguió caído (503): se usaron otra vez direcciones directas de `images.unsplash.com`, comparadas contra las huellas. Las 15 entradas de hoy van sin fotógrafo, así que la regla de 30 días por fotógrafo no se pudo comprobar.
+- Para borrar un logo sobre tela, copiar un pedazo de la misma tela con máscara difuminada queda más natural que desenfocar. Revisa también etiquetas chicas en lámparas y aparatos.
+- Antes de escribir un día de la semana en una plantilla, calcula la fecha: el 2 de enero de 2027 es sábado.
