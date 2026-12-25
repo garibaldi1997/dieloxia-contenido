@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T19:40:12+00:00",
+  "actualizado": "2026-12-25T19:28:02+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -10343,12 +10343,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhUB6GaSmj5/",
-        "reach": 34,
+        "reach": 36,
         "saved": 0,
         "shares": 0,
-        "views": 36,
-        "ig_reels_avg_watch_time": 3465,
-        "ig_reels_video_view_total_time": 114350
+        "views": 38,
+        "ig_reels_avg_watch_time": 3669,
+        "ig_reels_video_view_total_time": 128447
       },
       "facebook": {
         "reacciones": 0,
@@ -10423,6 +10423,168 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1040951915100173/"
+      }
+    },
+    "2026-12-24-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-24T14:30:00-06:00",
+      "tema": "“Ahorita te contesto”: información comercial por porción 🏷️",
+      "instagram": {
+        "id": "17982455739171767",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhWESUyD4_j/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122127653343506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-24-reel-historia-taller-suspension": {
+      "tipo": "reel",
+      "fecha": "2026-12-24T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de suspensión hay 3 coches esperando… y 16 mensajes s",
+      "instagram": {
+        "id": "18022042208970660",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhWSArWAe9R/",
+        "reach": 72,
+        "saved": 0,
+        "shares": 0,
+        "views": 79,
+        "ig_reels_avg_watch_time": 5462,
+        "ig_reels_video_view_total_time": 393279
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1500433622053069/"
+      }
+    },
+    "2026-12-24-reel-historia-traslados": {
+      "tipo": "reel",
+      "fecha": "2026-12-24T18:00:00-06:00",
+      "tema": "Es Nochebuena, 6 de la tarde, todos van a cenar… y tu servicio de traslados ya tiene 20 me",
+      "instagram": {
+        "id": "18137283628855503",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhWcQtFhGhw/",
+        "reach": 7,
+        "saved": 0,
+        "shares": 0,
+        "views": 9,
+        "ig_reels_avg_watch_time": 1400,
+        "ig_reels_video_view_total_time": 9802
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1905912613871701/"
+      }
+    },
+    "2026-12-24-reel-historia-restaurante": {
+      "tipo": "reel",
+      "fecha": "2026-12-24T19:30:00-06:00",
+      "tema": "Es Nochebuena, 8 de la noche, y tu restaurante ya está lleno… y llegan 20 mensajes 🍽️",
+      "instagram": {
+        "id": "17932142739445818",
+        "comments_count": 0,
+        "like_count": 2,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhWmlHShnV-/",
+        "reach": 53,
+        "saved": 0,
+        "shares": 0,
+        "views": 61,
+        "ig_reels_avg_watch_time": 4569,
+        "ig_reels_video_view_total_time": 255882
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/3186877081704224/"
+      }
+    },
+    "2026-12-25-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-25T10:00:00-06:00",
+      "tema": "¿Tu WhatsApp ya está listo para 2027? 🧹",
+      "instagram": {
+        "id": "17953000521069645",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhYKRw2JCb8/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122127855069506678"
+      }
+    },
+    "2026-12-25-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-25T11:15:00-06:00",
+      "tema": "Da igual qué teléfono uses si nadie contesta ☎️",
+      "instagram": {
+        "id": "18140471227680004",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhYSs_HoKEM/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122127864651506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-25-reel-historia-cabanas": {
+      "tipo": "reel",
+      "fecha": "2026-12-25T13:00:00-06:00",
+      "tema": "Es Navidad, 1 de la tarde, todos buscan a dónde escaparse en Año Nuevo… y tus cabañas ya t",
+      "instagram": {
+        "id": "18130458241686757",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhYe1koA16u/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "ig_reels_avg_watch_time": 0,
+        "ig_reels_video_view_total_time": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1512844784145249/"
       }
     }
   }
