@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T19:28:02+00:00",
+  "actualizado": "2026-12-26T18:21:59+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -9925,7 +9925,7 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhOE9SnhBgX/",
-        "reach": 29,
+        "reach": 30,
         "saved": 0,
         "shares": 0,
         "views": 34,
@@ -10367,10 +10367,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DhVliSMjxNC/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 2
       },
       "facebook": {
         "reacciones": 0,
@@ -10457,12 +10457,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhWSArWAe9R/",
-        "reach": 72,
+        "reach": 83,
         "saved": 0,
         "shares": 0,
-        "views": 79,
+        "views": 89,
         "ig_reels_avg_watch_time": 5462,
-        "ig_reels_video_view_total_time": 393279
+        "ig_reels_video_view_total_time": 432312
       },
       "facebook": {
         "reacciones": 0,
@@ -10481,12 +10481,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhWcQtFhGhw/",
-        "reach": 7,
+        "reach": 8,
         "saved": 0,
         "shares": 0,
-        "views": 9,
-        "ig_reels_avg_watch_time": 1400,
-        "ig_reels_video_view_total_time": 9802
+        "views": 10,
+        "ig_reels_avg_watch_time": 2806,
+        "ig_reels_video_view_total_time": 22453
       },
       "facebook": {
         "reacciones": 0,
@@ -10505,12 +10505,12 @@
         "like_count": 2,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhWmlHShnV-/",
-        "reach": 53,
+        "reach": 59,
         "saved": 0,
         "shares": 0,
-        "views": 61,
+        "views": 66,
         "ig_reels_avg_watch_time": 4569,
-        "ig_reels_video_view_total_time": 255882
+        "ig_reels_video_view_total_time": 276928
       },
       "facebook": {
         "reacciones": 0,
@@ -10573,18 +10573,156 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhYe1koA16u/",
-        "reach": 0,
+        "reach": 25,
         "saved": 0,
         "shares": 0,
-        "views": 0,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "views": 32,
+        "ig_reels_avg_watch_time": 2842,
+        "ig_reels_video_view_total_time": 79601
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1512844784145249/"
+      }
+    },
+    "2026-12-25-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-25T14:30:00-06:00",
+      "tema": "¿Qué quedó guardado en el refri de tu WhatsApp? 🥡",
+      "instagram": {
+        "id": "18137207779843891",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhYpEh5GHkZ/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122127896745506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-25-reel-historia-gruas": {
+      "tipo": "reel",
+      "fecha": "2026-12-25T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde, es Navidad, y en tu servicio de grúas hay 3 coches esperando… y 16 ",
+      "instagram": {
+        "id": "18215898634317966",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhY2xsDvOGL/",
+        "reach": 11,
+        "saved": 0,
+        "shares": 0,
+        "views": 12,
+        "ig_reels_avg_watch_time": 3780,
+        "ig_reels_video_view_total_time": 45363
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1643843350848754/"
+      }
+    },
+    "2026-12-25-reel-historia-costillas": {
+      "tipo": "reel",
+      "fecha": "2026-12-25T19:30:00-06:00",
+      "tema": "Es Navidad, 8 de la noche, ya nadie quiere recalentado… y tu negocio de costillas ya tiene",
+      "instagram": {
+        "id": "18135175588906391",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhZLcN2vd0V/",
+        "reach": 63,
+        "saved": 0,
+        "shares": 0,
+        "views": 69,
+        "ig_reels_avg_watch_time": 5838,
+        "ig_reels_video_view_total_time": 379511
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1696031435590913/"
+      }
+    },
+    "2026-12-25-reel-historia-pension-mascotas": {
+      "tipo": "reel",
+      "fecha": "2026-12-25T20:45:00-06:00",
+      "tema": "Es Navidad, 9 de la noche, tu pensión para mascotas ya cerró… y mañana medio mundo sale de",
+      "instagram": {
+        "id": "18009459290888004",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhZUFsdSSJ2/",
+        "reach": 25,
+        "saved": 0,
+        "shares": 0,
+        "views": 27,
+        "ig_reels_avg_watch_time": 4936,
+        "ig_reels_video_view_total_time": 123424
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1825454058545946/"
+      }
+    },
+    "2026-12-26-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-26T10:00:00-06:00",
+      "tema": "La cuesta de enero empieza en 6 días. ¿Vas a bajar tus precios? ⛰️",
+      "instagram": {
+        "id": "18383349934214014",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhavC8PpVB9/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122128080387506678"
+      }
+    },
+    "2026-12-26-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-26T11:15:00-06:00",
+      "tema": "Al año le quedan 5 días. ¿Y a la paciencia de tu cliente? ⏳",
+      "instagram": {
+        "id": "18118700483624377",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dha3gx7jRev/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122128093095506678&set=a.122093668107506678&type=3"
       }
     }
   }
