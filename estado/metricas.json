@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T18:21:59+00:00",
+  "actualizado": "2026-12-27T18:35:34+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -10573,12 +10573,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhYe1koA16u/",
-        "reach": 25,
+        "reach": 26,
         "saved": 0,
         "shares": 0,
         "views": 32,
         "ig_reels_avg_watch_time": 2842,
-        "ig_reels_video_view_total_time": 79601
+        "ig_reels_video_view_total_time": 81770
       },
       "facebook": {
         "reacciones": 0,
@@ -10616,15 +10616,15 @@
       "instagram": {
         "id": "18215898634317966",
         "comments_count": 0,
-        "like_count": 0,
+        "like_count": 2,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhY2xsDvOGL/",
-        "reach": 11,
+        "reach": 51,
         "saved": 0,
         "shares": 0,
-        "views": 12,
-        "ig_reels_avg_watch_time": 3780,
-        "ig_reels_video_view_total_time": 45363
+        "views": 57,
+        "ig_reels_avg_watch_time": 9208,
+        "ig_reels_video_view_total_time": 478863
       },
       "facebook": {
         "reacciones": 0,
@@ -10643,12 +10643,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhZLcN2vd0V/",
-        "reach": 63,
+        "reach": 78,
         "saved": 0,
         "shares": 0,
-        "views": 69,
+        "views": 86,
         "ig_reels_avg_watch_time": 5838,
-        "ig_reels_video_view_total_time": 379511
+        "ig_reels_video_view_total_time": 434096
       },
       "facebook": {
         "reacciones": 0,
@@ -10667,12 +10667,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhZUFsdSSJ2/",
-        "reach": 25,
+        "reach": 32,
         "saved": 0,
         "shares": 0,
-        "views": 27,
-        "ig_reels_avg_watch_time": 4936,
-        "ig_reels_video_view_total_time": 123424
+        "views": 36,
+        "ig_reels_avg_watch_time": 6398,
+        "ig_reels_video_view_total_time": 204747
       },
       "facebook": {
         "reacciones": 0,
@@ -10691,10 +10691,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DhavC8PpVB9/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 1
       },
       "facebook": {
         "reacciones": 0,
@@ -10723,6 +10723,168 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122128093095506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-26-reel-historia-barra-cocteles": {
+      "tipo": "reel",
+      "fecha": "2026-12-26T13:00:00-06:00",
+      "tema": "Es sábado, 1 de la tarde, faltan 5 días para Año Nuevo… y tu barra de cocteles ya tiene 20",
+      "instagram": {
+        "id": "18153186043491082",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhbDt4chK-M/",
+        "reach": 5,
+        "saved": 0,
+        "shares": 0,
+        "views": 4,
+        "ig_reels_avg_watch_time": 6900,
+        "ig_reels_video_view_total_time": 27601
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1220510140409604/"
+      }
+    },
+    "2026-12-26-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-26T14:30:00-06:00",
+      "tema": "¿Qué titular saldría hoy sobre el WhatsApp de tu negocio? 📰",
+      "instagram": {
+        "id": "18136405156836248",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhbN1nRiQNb/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122128118451506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-26-reel-historia-taller-afinacion": {
+      "tipo": "reel",
+      "fecha": "2026-12-26T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de afinación hay 3 coches esperando… y 16 mensajes si",
+      "instagram": {
+        "id": "18392961106233280",
+        "comments_count": 0,
+        "like_count": 2,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dhbbo2dSFbK/",
+        "reach": 57,
+        "saved": 0,
+        "shares": 0,
+        "views": 60,
+        "ig_reels_avg_watch_time": 3837,
+        "ig_reels_video_view_total_time": 207239
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/3211220535891690/"
+      }
+    },
+    "2026-12-26-reel-historia-pastas": {
+      "tipo": "reel",
+      "fecha": "2026-12-26T19:30:00-06:00",
+      "tema": "Es sábado, 8 de la noche, y tu local de pastas ya tiene fila… y llegan 20 pedidos por What",
+      "instagram": {
+        "id": "17925513714241162",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhbwPyHgHlq/",
+        "reach": 51,
+        "saved": 0,
+        "shares": 0,
+        "views": 59,
+        "ig_reels_avg_watch_time": 3759,
+        "ig_reels_video_view_total_time": 187973
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1917385165924384/"
+      }
+    },
+    "2026-12-26-reel-historia-escuela-box": {
+      "tipo": "reel",
+      "fecha": "2026-12-26T20:45:00-06:00",
+      "tema": "Es sábado, 9 de la noche, y tu escuela de box ya cerró 🥊",
+      "instagram": {
+        "id": "18122953568331377",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dhb431FyjRf/",
+        "reach": 52,
+        "saved": 0,
+        "shares": 0,
+        "views": 53,
+        "ig_reels_avg_watch_time": 2624,
+        "ig_reels_video_view_total_time": 139093
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1187846737316639/"
+      }
+    },
+    "2026-12-27-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-27T10:00:00-06:00",
+      "tema": "¿Te ofrecieron un asistente para tu WhatsApp? 🤔",
+      "instagram": {
+        "id": "18190372069425128",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhdTzUsDC63/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122128286469506678"
+      }
+    },
+    "2026-12-27-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-27T11:15:00-06:00",
+      "tema": "El 31 a las 12 te van a llegar 100 “Feliz Año” 🎆",
+      "instagram": {
+        "id": "18156631357584892",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhdcRCUgGV_/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122128298949506678&set=a.122093668107506678&type=3"
       }
     }
   }
