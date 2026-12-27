@@ -485,3 +485,12 @@ Garibaldi: "variable los videos para todo tipo de negocio".
 - Los ganchos de historia duran 6–8 s y se quedaban en una sola foto. `historia.js` ya acepta `f1b` + `f1bo` + `anc.corte` para cortar a otra foto a mitad del gancho. Úsalo cuando el gancho pase de 4 s y compara el tiempo de visualización contra los reels anteriores.
 - `txtSize` del gancho: con 27–29 caracteres por línea, 53–55 queda dentro de x 90–980.
 - El conector de Unsplash siguió caído (503, tercer día): 16 fotos por dirección directa de `images.unsplash.com`, comparadas contra las huellas. Van sin fotógrafo, así que la regla de 30 días por fotógrafo no se pudo comprobar.
+
+## 2026-12-27 · Métricas y cuidados técnicos
+- Métricas (última medición: 26/12 12:22 CDMX; los reels del 26/12 salieron después, sin datos): del 25/12, costillas 19:30 = 63 (69 vistas, 5.8 s, Dalia; comida + noche), cabañas 13:00 = 25 (Dalia), pensión para mascotas "ya cerró" 20:45 = 25 (Jorge) y grúas 16:30 = 11 (Jorge). Del 24/12 completo: taller de suspensión 83 y restaurante lleno 59. Carruseles y posts 0–1. Seguidores: 8, sin cambio. Las 7 piezas del 26/12 se publicaron sin errores.
+- Regla del 13:00 RESUELTA: el primer dato completo fue 25 (más de 10), así que la franja se queda.
+- Hoy (domingo): academia de baile cerrada en domingo 13:00 (Dalia, comentarios; estructura de vestidos 101 y bicicletas 89), taller de clutch 16:30 (Jorge, compartir), pollo frito 19:30 (Dalia, guardar; comida + noche) y coworking "ya cerró" 20:45 (Jorge, comentarios). Carrusel "6 preguntas antes de contratar un asistente" 10:00 (guardar); posts 11:15 (foto de fuegos artificiales, dieloxia.com) y 14:30 (formato nuevo: racimo "Las 12 uvas del dueño de negocio", seguir).
+- El conector de Unsplash sigue caído (503, cuarto día): 17 fotos por dirección directa, comparadas contra las huellas y sin fotógrafo, así que la regla de 30 días por fotógrafo no se pudo comprobar.
+- Con Unsplash caído, elige el giro DESPUÉS de ver la hoja de contacto: primero junta 60–80 fotos libres y luego decide. Revisa que la foto sea del giro de verdad (un tostador de café pasaba por mecánico y unos tacos de pescado por pollo).
+- Para borrar un emblema o rótulo pequeño, copia un pedazo vecino de la misma pieza (parrilla, poste) con máscara difuminada. Para convertir un local de día en noche, oscurece y tiñe de azul la foto.
+- Si el contador de pérdida dice "−5", marca 5 chats como perdidos en la lista: con 3 no cuadraba.
