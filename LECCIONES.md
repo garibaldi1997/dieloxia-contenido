@@ -494,3 +494,16 @@ Garibaldi: "variable los videos para todo tipo de negocio".
 - Con Unsplash caído, elige el giro DESPUÉS de ver la hoja de contacto: primero junta 60–80 fotos libres y luego decide. Revisa que la foto sea del giro de verdad (un tostador de café pasaba por mecánico y unos tacos de pescado por pollo).
 - Para borrar un emblema o rótulo pequeño, copia un pedazo vecino de la misma pieza (parrilla, poste) con máscara difuminada. Para convertir un local de día en noche, oscurece y tiñe de azul la foto.
 - Si el contador de pérdida dice "−5", marca 5 chats como perdidos en la lista: con 3 no cuadraba.
+
+## 2026-12-28 · Reporte semanal (21–27/12) y cuidados técnicos
+- Semana 21–27/12 (Instagram, máximo medido; faltan los 4 reels del 27/12, que salieron después de la última medición, 27/12 12:35 CDMX): 24 reels = 715 de alcance y 795 vistas. La semana anterior completa cerró en 1,399 con 28 reels: por reel, 30 contra 50 (−40 %). Carruseles 7 = 4; imágenes 13 = 2. Guardados, compartidos y comentarios: 0. Seguidores: 8 (+0 en la semana). Las 7 piezas del 27/12 se publicaron sin errores.
+- Del 26/12 (casi 24 h): taller de afinación 16:30 = 57 (Jorge), escuela de box "ya cerró" 20:45 = 52 (Jorge), pastas 19:30 = 51 (Dalia) y barra de cocteles 13:00 = 5 (Dalia). Del 25/12 completo: costillas 78, grúas 51, pensión 32, cabañas 26. Mejor de la semana: taller de suspensión, 83.
+- Reels por hora en la semana: 19:30 = 47 de promedio, 16:30 = 43, 20:45 = 42, 13:00 = 16, 12:00 = 9 y 18:00 = 7. Se quedan 16:30, 19:30 y 20:45. El 13:00 (26 y 5) cambia hoy de estructura: producto de temporada con fecha ("ya le piden rosca para el 6 de enero"). Si queda bajo 20, ese reel se mueve a las 17:45 o 22:00.
+- Voz: Jorge 12 reels = 491 de alcance y 5.4 s de visualización; Dalia 12 = 224 y 4.6 s. Dalia tuvo las franjas flojas (12:00, 13:00 y 18:00): la diferencia es sobre todo de horario.
+- El corte a otra foto a mitad del gancho (`f1b`, desde el 26/12) aún no muestra mejora: 2.6–6.9 s de visualización, contra 5.0 s de promedio en la semana. Se mantiene unos días más antes de decidir.
+- CTA: compartir (suspensión), guardar (costillas) y comentarios (pastas) quedaron arriba, pero ninguno movió guardados ni comentarios.
+- Hoy (lunes): panadería con rosca 13:00 (Dalia, comentarios), cambio de aceite 16:30 (Jorge, compartir), tacos de asada 19:30 (Dalia, guardar) y escuela de natación "ya cerró" 20:45 (Jorge, comentarios). Carrusel "¿Subes precios en enero?" 10:00 (tema nuevo, con mensaje para copiar); posts 11:15 (foto de agenda, dieloxia.com) y 14:30 (formato nuevo: pase de abordar, seguir).
+- Unsplash sigue caído (503, quinto día): 18 fotos por dirección directa, comparadas contra las huellas y sin fotógrafo. No hay foto libre de rosca de Reyes: se usó pan de vitrina y la rosca va en el texto.
+- Etiqueta de marca en una botella: rellenar el polígono de la etiqueta con un degradado del color del envase, borde difuminado y un poco de grano queda natural.
+- Metricool devolvió 0 en todas las horas del lunes: los horarios salieron de las métricas propias.
+- Títulos de cierre: dos frases cortas separadas con `<br>` ("Tú al motor.<br>Tu chat agenda."); sin el salto, "TU" quedaba solo al final de la línea.
