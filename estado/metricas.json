@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T18:35:34+00:00",
+  "actualizado": "2026-12-28T23:32:09+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -10227,10 +10227,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DhTHY4njRBW/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 1
       },
       "facebook": {
         "reacciones": 0,
@@ -10781,12 +10781,12 @@
         "like_count": 2,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dhbbo2dSFbK/",
-        "reach": 57,
+        "reach": 63,
         "saved": 0,
         "shares": 0,
-        "views": 60,
-        "ig_reels_avg_watch_time": 3837,
-        "ig_reels_video_view_total_time": 207239
+        "views": 66,
+        "ig_reels_avg_watch_time": 4042,
+        "ig_reels_video_view_total_time": 242556
       },
       "facebook": {
         "reacciones": 0,
@@ -10805,12 +10805,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhbwPyHgHlq/",
-        "reach": 51,
+        "reach": 52,
         "saved": 0,
         "shares": 0,
-        "views": 59,
-        "ig_reels_avg_watch_time": 3759,
-        "ig_reels_video_view_total_time": 187973
+        "views": 60,
+        "ig_reels_avg_watch_time": 4217,
+        "ig_reels_video_view_total_time": 215101
       },
       "facebook": {
         "reacciones": 0,
@@ -10829,12 +10829,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dhb431FyjRf/",
-        "reach": 52,
+        "reach": 61,
         "saved": 0,
         "shares": 0,
-        "views": 53,
-        "ig_reels_avg_watch_time": 2624,
-        "ig_reels_video_view_total_time": 139093
+        "views": 69,
+        "ig_reels_avg_watch_time": 3629,
+        "ig_reels_video_view_total_time": 228652
       },
       "facebook": {
         "reacciones": 0,
@@ -10885,6 +10885,238 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122128298949506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-27-reel-historia-academia-baile": {
+      "tipo": "reel",
+      "fecha": "2026-12-27T13:00:00-06:00",
+      "tema": "Es domingo, 1 de la tarde, tu academia de baile está cerrada… y tu WhatsApp ya tiene 23 me",
+      "instagram": {
+        "id": "18109226939377076",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhdoW5Vtagb/",
+        "reach": 8,
+        "saved": 0,
+        "shares": 0,
+        "views": 9,
+        "ig_reels_avg_watch_time": 2465,
+        "ig_reels_video_view_total_time": 19725
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2193385104596727/"
+      }
+    },
+    "2026-12-27-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-27T14:30:00-06:00",
+      "tema": "Las 12 uvas del dueño de negocio 🍇",
+      "instagram": {
+        "id": "18113747966251594",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhdyuoUjwGX/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 1
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122128326825506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-27-reel-historia-taller-clutch": {
+      "tipo": "reel",
+      "fecha": "2026-12-27T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de clutch hay 3 coches esperando… y 16 mensajes sin c",
+      "instagram": {
+        "id": "18087911087706545",
+        "comments_count": 0,
+        "like_count": 2,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DheAYs5gJMt/",
+        "reach": 104,
+        "saved": 0,
+        "shares": 0,
+        "views": 110,
+        "ig_reels_avg_watch_time": 5539,
+        "ig_reels_video_view_total_time": 559439
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1036511345623982/"
+      }
+    },
+    "2026-12-27-reel-historia-pollo-frito": {
+      "tipo": "reel",
+      "fecha": "2026-12-27T19:30:00-06:00",
+      "tema": "Es domingo, 8 de la noche, nadie quiere cocinar… y tu negocio de pollo frito ya tiene fila",
+      "instagram": {
+        "id": "18135903787695831",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DheVBFAsZVR/",
+        "reach": 58,
+        "saved": 0,
+        "shares": 0,
+        "views": 61,
+        "ig_reels_avg_watch_time": 4718,
+        "ig_reels_video_view_total_time": 273649
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1811415883263180/"
+      }
+    },
+    "2026-12-27-reel-historia-coworking": {
+      "tipo": "reel",
+      "fecha": "2026-12-27T20:45:00-06:00",
+      "tema": "Es domingo, 9 de la noche, y tu coworking ya cerró 🏢",
+      "instagram": {
+        "id": "18095199248269157",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dhedn-Ihx5S/",
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "views": 3,
+        "ig_reels_avg_watch_time": 4984,
+        "ig_reels_video_view_total_time": 14952
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1192894123146069/"
+      }
+    },
+    "2026-12-28-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-28T10:00:00-06:00",
+      "tema": "¿Vas a subir precios en enero? Avisa bien y el cliente se queda 🏷️",
+      "instagram": {
+        "id": "18023048165990737",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dhf4nrqiY9u/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122128527561506678"
+      }
+    },
+    "2026-12-28-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-28T11:15:00-06:00",
+      "tema": "Tu enero ya se está llenando. Solo que en el WhatsApp 📅",
+      "instagram": {
+        "id": "18118113035238088",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhgBM9bFCAJ/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122128539399506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-28-reel-historia-panaderia-rosca": {
+      "tipo": "reel",
+      "fecha": "2026-12-28T13:00:00-06:00",
+      "tema": "Es lunes, 1 de la tarde, y a tu panadería ya le piden rosca para el 6 de enero 👑",
+      "instagram": {
+        "id": "18149095447595335",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhgNIdThgsp/",
+        "reach": 6,
+        "saved": 0,
+        "shares": 0,
+        "views": 7,
+        "ig_reels_avg_watch_time": 2533,
+        "ig_reels_video_view_total_time": 17737
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/4819394338294426/"
+      }
+    },
+    "2026-12-28-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-28T14:30:00-06:00",
+      "tema": "Último llamado para el vuelo 2027 ✈️",
+      "instagram": {
+        "id": "18660685156057161",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhgXdrzAYvu/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122128563171506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-28-reel-historia-cambio-aceite": {
+      "tipo": "reel",
+      "fecha": "2026-12-28T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de cambio de aceite hay 3 coches esperando… y 16 mens",
+      "instagram": {
+        "id": "18084782396727976",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhglMfivNoA/",
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "views": 6,
+        "ig_reels_avg_watch_time": 3304,
+        "ig_reels_video_view_total_time": 13219
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1046261621214893/"
       }
     }
   }
