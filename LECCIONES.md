@@ -507,3 +507,13 @@ Garibaldi: "variable los videos para todo tipo de negocio".
 - Etiqueta de marca en una botella: rellenar el polígono de la etiqueta con un degradado del color del envase, borde difuminado y un poco de grano queda natural.
 - Metricool devolvió 0 en todas las horas del lunes: los horarios salieron de las métricas propias.
 - Títulos de cierre: dos frases cortas separadas con `<br>` ("Tú al motor.<br>Tu chat agenda."); sin el salto, "TU" quedaba solo al final de la línea.
+
+## 2026-12-29 · Métricas y cuidados técnicos
+- Métricas (última medición: 28/12 17:32 CDMX): del 27/12, taller de clutch 16:30 = 104 (110 vistas, 5.5 s de visualización, Jorge), pollo frito 19:30 = 58 (61 vistas, Dalia), academia de baile cerrada en domingo 13:00 = 8 (Dalia) y coworking "ya cerró" 20:45 = 3 (Jorge). Del 28/12 solo hay datos de pocas horas (rosca 13:00 = 6, cambio de aceite 16:30 = 3): no sirven para comparar. Carruseles e imágenes 0–1. Seguidores: 8, sin cambio. Las 7 piezas del 28/12 se publicaron sin errores.
+- Regla del 13:00 APLICADA: lleva 26, 5, 8 y 6 (el último, parcial). Ese reel se movió a las 15:15, hora no probada. No fue a las 17:45 ni a las 22:00 porque las voces quedarían pegadas (el taller de las 16:30 va siempre con Jorge y ayer cerró Jorge). Si el 15:15 queda bajo 20 con dato completo, probar 22:00.
+- Hoy (martes): tienda de trajes para el 31 15:15 (Dalia, guardar), taller de vochos 16:30 (Jorge, compartir), local de sopas 19:30 (Dalia, comentarios) y academia de música "ya cerró" 20:45 (Jorge, seguir). Carrusel "Hoy, tú eres el cliente misterioso" 9:45 (6 pruebas para calificar tu WhatsApp, guardar); posts 11:45 (foto de confeti, dieloxia.com) y 13:30 (formato nuevo: "Testamento del 2026", comentarios).
+- Los textos de hoy solo prometen lo comprobado: contestar al instante preguntas repetidas y pasar el chat a una persona. Sin "cita agendada" ni "apartado" automáticos (criterio de `equipo/README.md`).
+- `equipo/README.md` propone otra forma de trabajar (menos piezas, sin fórmula fija) y dice que espera el visto bueno del dueño: hoy se siguió la cuota normal de 7 piezas.
+- El conector de Unsplash sigue caído (503, sexto día): 18 fotos por dirección directa, comparadas contra las huellas y sin fotógrafo. La regla de 30 días por fotógrafo no se pudo comprobar.
+- En `historia.js`, la tarjeta `ok1` mide 380 px: "Respondido 3:01 pm" se parte en dos líneas. Pon ahí el texto corto ("Menú enviado") y la hora en `ok2`.
+- La foto `photo-1558618666` parece mecánico, pero la herramienta es de tostar café: no usarla en talleres.
