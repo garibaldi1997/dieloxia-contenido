@@ -1,0 +1,1 @@
+python3 sonido.py && ffmpeg -v error -y -framerate 30 -i frames/f%05d.jpg -i mezcla.wav -vf "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p" -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:v libx264 -profile:v high -crf 20 -maxrate 2600k -bufsize 5200k -preset slow -c:a aac -b:a 160k -ar 44100 -movflags +faststart -shortest reel.mp4

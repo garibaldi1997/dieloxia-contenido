@@ -1,0 +1,18 @@
+[
+  {
+    "id": "dx01-lun-talla-doce",
+    "estado": "prueba, sin programar",
+    "titulo": "Talla doce",
+    "giro": "tienda de uniformes",
+    "apertura": "contador que corre y tira de boletos",
+    "formato": "mesa 3D con turnero",
+    "voz": "costurera (Dalia) y cliente en nota de voz (Jorge)",
+    "duracion_s": 41.6,
+    "tipografia": "Courier Prime, Anton y Work Sans",
+    "paleta": "tartán verde y azul, rojo, papel",
+    "sonido": "impresora de boletos y máquina de coser, sin música",
+    "cierre": "boleto con logo",
+    "persona_real": false,
+    "presencia_humana": "sombra de la costurera"
+  }
+]
