@@ -1,0 +1,2 @@
+#voz es-MX-DaliaNeural +6%
+El uno: ¿tienen talla doce? El dos: ¿hay talla doce? El tres: oiga, ¿y la doce?
