@@ -7,7 +7,7 @@ const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSi
 const S=new T.Scene();S.environment=new T.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture;
 const FOV=28,DZ=9.6/Math.tan(FOV/2*Math.PI/180),cam=new T.PerspectiveCamera(FOV,1080/1920,1,120);
 const sol=new T.DirectionalLight('#fff1d6',3);sol.position.set(-7,9,16);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-9,right:9,top:13,bottom:-13,near:1,far:50});sol.shadow.radius=5;sol.shadow.bias=-.0006;S.add(sol);
-const lamp=new T.SpotLight('#ffb765',0,40,.62,.75,1.2);lamp.position.set(5,3,15);lamp.target.position.set(.2,-1.2,0);S.add(lamp,lamp.target);
+const lamp=new T.SpotLight('#ffb765',0,40,.80,.8,1.2);lamp.position.set(5,3,15);lamp.target.position.set(.4,-3.4,0);S.add(lamp,lamp.target);
 const cv=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t};
 // tela a cuadros de uniforme
 const tela=cv(1024,1024,(g,w)=>{g.fillStyle='#1d4a3d';g.fillRect(0,0,w,w);const B=[[60,150,'#12243f',.62],[250,60,'#a62b2b',.5],[360,14,'#e8c65a',.75],[560,190,'#12243f',.55],[640,18,'#e9e2cf',.55],[830,60,'#a62b2b',.5],[930,10,'#e8c65a',.7]];for(const v of [0,1])for(const[x,a,c,o]of B){g.globalAlpha=o;g.fillStyle=c;v?g.fillRect(x,0,a,w):g.fillRect(0,x,w,a)}g.globalAlpha=1;const d=g.getImageData(0,0,w,w);for(let y=0;y<w;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4,k=((x+y)%8<4?1.1:.86)+(rnd()-.5)*.1;d.data[i]*=k;d.data[i+1]*=k;d.data[i+2]*=k}g.putImageData(d,0,0)});tela.wrapS=tela.wrapT=T.RepeatWrapping;tela.repeat.set(3.1,4.4);
@@ -76,9 +76,9 @@ window.render=t=>{
  sello.visible=t>=sel;const sp=out(pr(t,sel,.12));sello.scale.setScalar(mix(1.7,1,sp));sello.material.opacity=.86*sp;
  {const p=pr(t,imp,.85),q=ea(pr(t,imp+.8,.45)),b=ea(pr(t,tapa,.5)),pas=Math.floor(p*7)/7+ea((p*7%1)*1.6)/7;resp.visible=t>imp&&t<tapa+1.1;resp.position.set(-.27,mix(mix(3.1,1.0,Math.min(1,pas)),-.35,q)-b*2.2,p<1?1.42:mix(mix(1.42,3.3,q)+Math.sin(q*3.14)*.4,1.3,b));resp.rotation.z=-.015*q-.1*b;resp.scale.setScalar(mix(1,1.24,q*(1-b)))}
  // luces
- const nn=ea(pr(t,noche,.9)),cc=ea(pr(t,cie,.7)),dia=1-nn*(1-cc*.95);sol.intensity=2.45*mix(.09,1,dia);sol.color.set(dia>.5?'#fff1d6':'#8fb0ff');lamp.intensity=150*(1-dia);S.environmentIntensity=mix(.16,.62,dia);
+ const nn=ea(pr(t,noche,.9)),cc=ea(pr(t,cie,.7)),dia=1-nn*(1-cc*.95);sol.intensity=2.45*mix(.09,1,dia);sol.color.set(dia>.5?'#fff1d6':'#8fb0ff');lamp.intensity=165*(1-dia);S.environmentIntensity=mix(.16,.62,dia);
  // sombra
- const co=t*7.4;som.position.set(1.5+Math.sin(t*.7)*.3+nn*.5,-6.5-nn*1.7+Math.sin(co)*.10*(1-nn)+Math.sin(t*1.1)*.2-cc*6,4.5);som.rotation.z=.10+Math.sin(t*.9)*.025;som.material.opacity=.42*(1-cc)*mix(1,.75,nn);
+ const co=t*7.4;som.position.set(1.5+Math.sin(t*.7)*.3+nn*.75+nn*Math.sin(t*.9)*.18,-6.5-nn*.85+Math.sin(co)*.10*(1-nn)+Math.sin(t*1.1)*.2-cc*6,4.5);som.rotation.z=.10+Math.sin(t*.9)*.025;som.material.opacity=.42*(1-cc)*mix(1,1.38,nn);
  // cierre
  {const p=ea(pr(t,cie,.75));fin.visible=t>cie;fin.position.set(-.27,mix(-14,-.2+.55,p),4.6);fin.rotation.z=mix(.12,0,p)}
  D.position.x=-.27+((t>cae0&&t<cae1)||(t<1.2)||(t>imp&&t<imp+.85)?Math.sin(t*140)*.022:0);
