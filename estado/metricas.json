@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T23:32:09+00:00",
+  "actualizado": "2026-12-29T20:57:51+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -9625,10 +9625,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DhJMbcMmjQi/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 1
       },
       "facebook": {
         "reacciones": 0,
@@ -10829,12 +10829,12 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dhb431FyjRf/",
-        "reach": 61,
+        "reach": 62,
         "saved": 0,
         "shares": 0,
-        "views": 69,
-        "ig_reels_avg_watch_time": 3629,
-        "ig_reels_video_view_total_time": 228652
+        "views": 70,
+        "ig_reels_avg_watch_time": 3753,
+        "ig_reels_video_view_total_time": 240192
       },
       "facebook": {
         "reacciones": 0,
@@ -10943,7 +10943,7 @@
         "like_count": 2,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DheAYs5gJMt/",
-        "reach": 104,
+        "reach": 105,
         "saved": 0,
         "shares": 0,
         "views": 110,
@@ -10991,12 +10991,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dhedn-Ihx5S/",
-        "reach": 3,
+        "reach": 4,
         "saved": 0,
         "shares": 0,
-        "views": 3,
+        "views": 4,
         "ig_reels_avg_watch_time": 4984,
-        "ig_reels_video_view_total_time": 14952
+        "ig_reels_video_view_total_time": 15751
       },
       "facebook": {
         "reacciones": 0,
@@ -11059,12 +11059,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhgNIdThgsp/",
-        "reach": 6,
+        "reach": 37,
         "saved": 0,
         "shares": 0,
-        "views": 7,
-        "ig_reels_avg_watch_time": 2533,
-        "ig_reels_video_view_total_time": 17737
+        "views": 41,
+        "ig_reels_avg_watch_time": 4350,
+        "ig_reels_video_view_total_time": 165318
       },
       "facebook": {
         "reacciones": 0,
@@ -11105,18 +11105,132 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhglMfivNoA/",
-        "reach": 3,
+        "reach": 20,
         "saved": 0,
         "shares": 0,
-        "views": 6,
+        "views": 26,
         "ig_reels_avg_watch_time": 3304,
-        "ig_reels_video_view_total_time": 13219
+        "ig_reels_video_view_total_time": 50840
       },
       "facebook": {
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "/reel/1046261621214893/"
+      }
+    },
+    "2026-12-28-reel-historia-tacos-asada": {
+      "tipo": "reel",
+      "fecha": "2026-12-28T19:30:00-06:00",
+      "tema": "Es lunes, 8 de la noche, hace frío… y tu puesto de tacos de asada ya tiene fila 🌮",
+      "instagram": {
+        "id": "17916060003671568",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dhg5vk2vfDT/",
+        "reach": 19,
+        "saved": 0,
+        "shares": 0,
+        "views": 21,
+        "ig_reels_avg_watch_time": 4431,
+        "ig_reels_video_view_total_time": 88631
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1879839499922502/"
+      }
+    },
+    "2026-12-28-reel-historia-escuela-natacion": {
+      "tipo": "reel",
+      "fecha": "2026-12-28T20:45:00-06:00",
+      "tema": "Es lunes, 9 de la noche, y tu escuela de natación ya cerró 🏊",
+      "instagram": {
+        "id": "18124414919007341",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhhCV9NBti0/",
+        "reach": 102,
+        "saved": 0,
+        "shares": 0,
+        "views": 113,
+        "ig_reels_avg_watch_time": 5230,
+        "ig_reels_video_view_total_time": 538791
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1513090251016585/"
+      }
+    },
+    "2026-12-29-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-29T09:45:00-06:00",
+      "tema": "¿Pasarías la prueba si hoy tú fueras tu propio cliente? 🔍",
+      "instagram": {
+        "id": "18106969748065011",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhibwUyochv/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122128719669506678"
+      }
+    },
+    "2026-12-29-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-29T11:45:00-06:00",
+      "tema": "¿Qué vas a encontrar en tu celular el 1 de enero? 🎉",
+      "instagram": {
+        "id": "18117592031182158",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhipZMpG-UL/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122128738479506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-29-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-29T13:30:00-06:00",
+      "tema": "Se leyó el testamento del 2026 📜",
+      "instagram": {
+        "id": "18189115738440539",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dhi1bOcnvZO/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122128754367506678&set=a.122093668107506678&type=3"
       }
     }
   }
