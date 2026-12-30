@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T20:57:51+00:00",
+  "actualizado": "2026-12-30T20:27:33+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -10087,12 +10087,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhQps56hZum/",
-        "reach": 6,
+        "reach": 7,
         "saved": 0,
         "shares": 0,
-        "views": 7,
-        "ig_reels_avg_watch_time": 1162,
-        "ig_reels_video_view_total_time": 8134
+        "views": 9,
+        "ig_reels_avg_watch_time": 1980,
+        "ig_reels_video_view_total_time": 15845
       },
       "facebook": {
         "reacciones": 0,
@@ -11083,10 +11083,10 @@
         "like_count": 0,
         "media_product_type": "FEED",
         "permalink": "https://www.instagram.com/p/DhgXdrzAYvu/",
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "views": 0
+        "views": 3
       },
       "facebook": {
         "reacciones": 0,
@@ -11231,6 +11231,168 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122128754367506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-29-reel-historia-trajes": {
+      "tipo": "reel",
+      "fecha": "2026-12-29T15:15:00-06:00",
+      "tema": "Es martes, 3 de la tarde, y a tu tienda de trajes ya le piden todo para el 31 👔",
+      "instagram": {
+        "id": "18170480656495319",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhjBaPSh-l8/",
+        "reach": 7,
+        "saved": 0,
+        "shares": 0,
+        "views": 7,
+        "ig_reels_avg_watch_time": 729,
+        "ig_reels_video_view_total_time": 5103
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1164619479790805/"
+      }
+    },
+    "2026-12-29-reel-historia-taller-vochos": {
+      "tipo": "reel",
+      "fecha": "2026-12-29T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de vochos hay 3 vochos esperando… y 16 mensajes sin c",
+      "instagram": {
+        "id": "18066282344905635",
+        "comments_count": 0,
+        "like_count": 1,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhjJ9oGsO4H/",
+        "reach": 104,
+        "saved": 0,
+        "shares": 0,
+        "views": 117,
+        "ig_reels_avg_watch_time": 7840,
+        "ig_reels_video_view_total_time": 799705
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1263410289359665/"
+      }
+    },
+    "2026-12-29-reel-historia-sopas": {
+      "tipo": "reel",
+      "fecha": "2026-12-29T19:30:00-06:00",
+      "tema": "Es martes, 8 de la noche, hace frío… y tu local de sopas ya está lleno 🍲",
+      "instagram": {
+        "id": "18004679250030055",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhjejaTpTer/",
+        "reach": 8,
+        "saved": 0,
+        "shares": 0,
+        "views": 9,
+        "ig_reels_avg_watch_time": 3971,
+        "ig_reels_video_view_total_time": 31770
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2374128933127339/"
+      }
+    },
+    "2026-12-29-reel-historia-academia-musica": {
+      "tipo": "reel",
+      "fecha": "2026-12-29T20:45:00-06:00",
+      "tema": "Son las 9 de la noche y tu academia de música ya cerró 🎸",
+      "instagram": {
+        "id": "18127452784955600",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhjnUJDhNum/",
+        "reach": 20,
+        "saved": 0,
+        "shares": 0,
+        "views": 25,
+        "ig_reels_avg_watch_time": 5810,
+        "ig_reels_video_view_total_time": 116216
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/2910906079282284/"
+      }
+    },
+    "2026-12-30-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2026-12-30T09:45:00-06:00",
+      "tema": "“¿Me facturas?” 🧾",
+      "instagram": {
+        "id": "18087793766740269",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhlAqeZn3P7/",
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 1
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122128935711506678"
+      }
+    },
+    "2026-12-30-post1": {
+      "tipo": "imagen",
+      "fecha": "2026-12-30T11:45:00-06:00",
+      "tema": "¿Mañana cierras temprano? ¿Ya lo sabe tu WhatsApp? 🕑",
+      "instagram": {
+        "id": "17967262215255747",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhlOI59Dvh0/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122128959033506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-30-post2": {
+      "tipo": "imagen",
+      "fecha": "2026-12-30T13:30:00-06:00",
+      "tema": "Horóscopo 2027, según cómo contestas tu WhatsApp 🔮",
+      "instagram": {
+        "id": "18087214955349587",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhlaUBoDe1e/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122128971201506678&set=a.122093668107506678&type=3"
       }
     }
   }
