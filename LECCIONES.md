@@ -517,3 +517,12 @@ Garibaldi: "variable los videos para todo tipo de negocio".
 - El conector de Unsplash sigue caído (503, sexto día): 18 fotos por dirección directa, comparadas contra las huellas y sin fotógrafo. La regla de 30 días por fotógrafo no se pudo comprobar.
 - En `historia.js`, la tarjeta `ok1` mide 380 px: "Respondido 3:01 pm" se parte en dos líneas. Pon ahí el texto corto ("Menú enviado") y la hora en `ok2`.
 - La foto `photo-1558618666` parece mecánico, pero la herramienta es de tostar café: no usarla en talleres.
+
+## 2026-12-30 · Métricas y cuidados técnicos
+- Métricas (última medición: 29/12 14:57 CDMX; los reels del 29/12 salieron después, sin datos): del 28/12, escuela de natación "ya cerró" 20:45 = 102 (113 vistas, 5.2 s, Jorge), panadería con rosca 13:00 = 37 (Dalia), cambio de aceite 16:30 = 20 (Jorge) y tacos de asada 19:30 = 19 (Dalia). Del 27/12 completo: clutch 105, pollo frito 58, academia de baile 8, coworking 4. Carruseles e imágenes 0–1. Seguidores: 8, sin cambio. Las 7 piezas del 29/12 se publicaron sin errores.
+- "Ya cerró" con propósito de enero (box 62, natación 102) rinde mucho más que "ya cerró" de oficina (coworking 4): en las 20:45 usa giros ligados a un propósito personal.
+- El 15:15 sigue PENDIENTE: el reel del 29/12 a esa hora aún no tiene dato. Hoy se repite para tener dos; si quedan bajo 20, probar 22:00.
+- Hoy (miércoles): salón de uñas para el 31 15:15 (Dalia, guardar), detallado automotriz 16:30 (Jorge, compartir), tacos árabes 19:30 (Dalia, comentarios) y cancha de futbol "ya cerró" 20:45 (Jorge, seguir). Carrusel "¿Me facturas?" 9:45 (4 mensajes para copiar, diseño de ticket); posts 11:45 (foto, "Mañana cierras temprano", dieloxia.com) y 13:30 (formato nuevo: horóscopo 2027, comentarios).
+- El conector de Unsplash sigue caído (503, séptimo día): 21 fotos por dirección directa, comparadas contra las huellas y sin fotógrafo. La regla de 30 días por fotógrafo no se pudo comprobar.
+- En `historia.js`, con gancho de dos líneas en `txtY` 1190–1220 los subtítulos (y=1330) quedan encima: usa `subY` 1450 y `ctrlY` 1190. Con foto clara en la escena de control, `dim` 0.55 para que se lea la tarjeta.
+- Para borrar un escudo en tela, rellenar por interpolación desde el borde (promedio de vecinos repetido) y agregar grano queda más natural que copiar tela o desenfocar.
