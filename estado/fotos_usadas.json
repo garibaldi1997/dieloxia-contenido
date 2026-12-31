@@ -6392,5 +6392,19 @@
     "pieza": "2026-12-30-reel-historia-unas",
     "fecha": "2026-12-30",
     "unsplash": "photo-1604654894610-df63bc536371"
+  },
+  {
+    "huella": "e0c4999999d0c8c8",
+    "archivo": "carrusel_l.jpg",
+    "pieza": "2026-12-31-carrusel",
+    "fecha": "2026-12-31",
+    "unsplash": "photo-1506784983877-45594efa4cbe"
+  },
+  {
+    "huella": "f8f8fcbcbc9cf0f0",
+    "archivo": "post1_r.jpg",
+    "pieza": "2026-12-31-post1",
+    "fecha": "2026-12-31",
+    "unsplash": "photo-1470252649378-9c29740c9fa8"
   }
 ]
