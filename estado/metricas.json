@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T20:42:12+00:00",
+  "actualizado": "2027-01-01T21:01:31+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -11429,7 +11429,7 @@
         "like_count": 1,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dhlu38MhWZ0/",
-        "reach": 100,
+        "reach": 101,
         "saved": 0,
         "shares": 1,
         "views": 118,
@@ -11453,12 +11453,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhmDbL8Atjw/",
-        "reach": 18,
+        "reach": 21,
         "saved": 0,
         "shares": 0,
-        "views": 19,
-        "ig_reels_avg_watch_time": 3835,
-        "ig_reels_video_view_total_time": 69036
+        "views": 22,
+        "ig_reels_avg_watch_time": 4105,
+        "ig_reels_video_view_total_time": 86211
       },
       "facebook": {
         "reacciones": 0,
@@ -11545,12 +11545,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/Dhn7jhCK9y5/",
-        "reach": 0,
+        "reach": 27,
         "saved": 0,
         "shares": 0,
-        "views": 0,
-        "ig_reels_avg_watch_time": 0,
-        "ig_reels_video_view_total_time": 0
+        "views": 25,
+        "ig_reels_avg_watch_time": 2331,
+        "ig_reels_video_view_total_time": 58277
       },
       "facebook": {
         "reacciones": 0,
@@ -11579,6 +11579,144 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122129218041506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2026-12-31-reel-historia-taller-tableros": {
+      "tipo": "reel",
+      "fecha": "2026-12-31T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de tableros automotrices hay 3 coches esperando… y 16",
+      "instagram": {
+        "id": "18011829873008307",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhoTlDpgJs5/",
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "views": 126,
+        "ig_reels_avg_watch_time": 5895,
+        "ig_reels_video_view_total_time": 672039
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1202266195596728/"
+      }
+    },
+    "2026-12-31-reel-historia-paellas": {
+      "tipo": "reel",
+      "fecha": "2026-12-31T19:30:00-06:00",
+      "tema": "Es 31 de diciembre, 8 de la noche, y tu negocio de paellas ya no se da abasto 🥘",
+      "instagram": {
+        "id": "18154069357537893",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhooQxbhpog/",
+        "reach": 31,
+        "saved": 0,
+        "shares": 0,
+        "views": 36,
+        "ig_reels_avg_watch_time": 3060,
+        "ig_reels_video_view_total_time": 94889
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1539349648324549/"
+      }
+    },
+    "2026-12-31-reel-historia-entrenamiento": {
+      "tipo": "reel",
+      "fecha": "2026-12-31T20:45:00-06:00",
+      "tema": "Son las 9 de la noche del 31 y tu centro de entrenamiento ya cerró 🏋️",
+      "instagram": {
+        "id": "18122357744121479",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhowzCiofoJ/",
+        "reach": 32,
+        "saved": 0,
+        "shares": 0,
+        "views": 38,
+        "ig_reels_avg_watch_time": 4198,
+        "ig_reels_video_view_total_time": 138553
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/4772360673006451/"
+      }
+    },
+    "2027-01-01-carrusel": {
+      "tipo": "carrusel",
+      "fecha": "2027-01-01T09:45:00-06:00",
+      "tema": "¿Quién contesta hoy el WhatsApp de tu negocio? ¿Y con qué reglas? 📒",
+      "instagram": {
+        "id": "17897201730454425",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhqKKtnDBaB/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/122104850127506678/posts/122129384001506678"
+      }
+    },
+    "2027-01-01-post2": {
+      "tipo": "imagen",
+      "fecha": "2027-01-01T11:45:00-06:00",
+      "tema": "Comprueba que tu negocio no deja a nadie en visto ☑️",
+      "instagram": {
+        "id": "18144177985753780",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/DhqXwLfIFgS/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122129400459506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2027-01-01-post1": {
+      "tipo": "imagen",
+      "fecha": "2027-01-01T13:30:00-06:00",
+      "tema": "Hoy medio mundo empieza algo 🏃",
+      "instagram": {
+        "id": "18008087816808748",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "FEED",
+        "permalink": "https://www.instagram.com/p/Dhqj3Zzj86J/",
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "https://www.facebook.com/photo.php?fbid=122129413719506678&set=a.122093668107506678&type=3"
       }
     }
   }
