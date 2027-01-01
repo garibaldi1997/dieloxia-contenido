@@ -534,3 +534,13 @@ Garibaldi: "variable los videos para todo tipo de negocio".
 - El conector de Unsplash sigue caído (503, octavo día): fotos por dirección directa, comparadas contra las huellas y sin fotógrafo. La regla de 30 días por fotógrafo no se pudo comprobar.
 - En `historia.js`, con `glassY` 960 la hora toca el texto del gancho si `txtY` es 1140: usa 1172 o más. Con una cara en la escena de control, `chip3Y` 900 deja libres los ojos.
 - Fechas de 2027 ya verificadas: 14 de febrero domingo, Pascua 28 de marzo, 10 de mayo lunes, Día del Padre 20 de junio, 16 de septiembre jueves, 24 de diciembre viernes.
+
+## 2027-01-01 · Métricas y cuidados técnicos
+- Métricas (última medición: 31/12 14:42 CDMX; los reels del 31/12 de la tarde salieron después, sin datos): del 30/12, cancha de futbol "ya cerró" 20:45 = 101 (118 vistas, 7.4 s, 3 me gusta, Jorge), detallado 16:30 = 100 (118 vistas, 7.5 s, 1 compartido, Jorge), uñas para el 31 a las 15:15 = 52 (Dalia) y tacos árabes 19:30 = 18 (Dalia). Carruseles e imágenes 0–1. Seguidores: 8, sin cambio. Las 7 piezas del 31/12 se publicaron sin errores.
+- Regla del 15:15 RESUELTA: dio 8 (trajes) y 52 (uñas, con urgencia de "para mañana"). Como uno pasó de 20, la franja se queda, con giros que tengan una razón para escribir ESE día.
+- El 19:30 con Dalia lleva 19, 9 y 18 ("hace frío… y ya tiene fila"): hoy cambia el motivo a un propósito de enero (comer sano). Si queda bajo 20 con dato completo, el 19:30 deja la comida de antojo y prueba otra estructura.
+- "Ya cerró" + propósito suma natación 102 y cancha 101 (box 62, academia de música 22): se mantiene a las 20:45.
+- Hoy (viernes, 1 de enero): agencia de bodas 15:15 (Dalia, comentarios; "anoche muchos dieron el anillo"), taller de drones 16:30 (Jorge, compartir), comida saludable 19:30 (Dalia, guardar) y escuela de tenis "ya cerró" 20:45 (Jorge, seguir). Carrusel "Manual para quien contesta tu WhatsApp" 9:45 (guardar; páginas con pestañas); posts 11:45 (formato nuevo: verificación por cuadros, comentarios) y 13:30 (foto de corredores, dieloxia.com).
+- El conector de Unsplash sigue caído (502, noveno día): 17 fotos por dirección directa, comparadas contra las huellas y sin fotógrafo. La regla de 30 días por fotógrafo no se pudo comprobar. Casi no quedan fotos libres de mecánicos: el taller de hoy fue de drones por eso.
+- Para borrar letras sobre una superficie lisa: `cv2.inpaint` con una máscara de las letras (umbral de brillo dentro de un polígono que NO toque el borde del objeto). Si el polígono toca el fondo, el objeto se deforma. Haz la limpieza antes de lanzar el render.
+- No hay tendencias publicadas de la semana del 1/1/2027: las fuentes llegan a diciembre de 2026.
