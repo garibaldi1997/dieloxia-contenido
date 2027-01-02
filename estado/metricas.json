@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T21:01:31+00:00",
+  "actualizado": "2027-01-02T19:08:14+00:00",
   "publicaciones": {
     "2026-10-16-prueba-post": {
       "tipo": "imagen",
@@ -11434,7 +11434,7 @@
         "shares": 1,
         "views": 118,
         "ig_reels_avg_watch_time": 7458,
-        "ig_reels_video_view_total_time": 738348
+        "ig_reels_video_view_total_time": 742670
       },
       "facebook": {
         "reacciones": 0,
@@ -11482,7 +11482,7 @@
         "shares": 0,
         "views": 118,
         "ig_reels_avg_watch_time": 7387,
-        "ig_reels_video_view_total_time": 753485
+        "ig_reels_video_view_total_time": 754737
       },
       "facebook": {
         "reacciones": 0,
@@ -11591,12 +11591,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhoTlDpgJs5/",
-        "reach": 116,
+        "reach": 117,
         "saved": 0,
         "shares": 0,
-        "views": 126,
+        "views": 127,
         "ig_reels_avg_watch_time": 5895,
-        "ig_reels_video_view_total_time": 672039
+        "ig_reels_video_view_total_time": 674026
       },
       "facebook": {
         "reacciones": 0,
@@ -11615,12 +11615,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhooQxbhpog/",
-        "reach": 31,
+        "reach": 53,
         "saved": 0,
         "shares": 0,
-        "views": 36,
-        "ig_reels_avg_watch_time": 3060,
-        "ig_reels_video_view_total_time": 94889
+        "views": 58,
+        "ig_reels_avg_watch_time": 4427,
+        "ig_reels_video_view_total_time": 225819
       },
       "facebook": {
         "reacciones": 0,
@@ -11639,12 +11639,12 @@
         "like_count": 0,
         "media_product_type": "REELS",
         "permalink": "https://www.instagram.com/reel/DhowzCiofoJ/",
-        "reach": 32,
+        "reach": 36,
         "saved": 0,
         "shares": 0,
-        "views": 38,
-        "ig_reels_avg_watch_time": 4198,
-        "ig_reels_video_view_total_time": 138553
+        "views": 43,
+        "ig_reels_avg_watch_time": 4661,
+        "ig_reels_video_view_total_time": 172471
       },
       "facebook": {
         "reacciones": 0,
@@ -11717,6 +11717,102 @@
         "comentarios": 0,
         "compartidos": 0,
         "permalink": "https://www.facebook.com/photo.php?fbid=122129413719506678&set=a.122093668107506678&type=3"
+      }
+    },
+    "2027-01-01-reel-historia-agencia-bodas": {
+      "tipo": "reel",
+      "fecha": "2027-01-01T15:15:00-06:00",
+      "tema": "Es 1 de enero, 3 de la tarde. Anoche muchos dieron el anillo… y hoy ya buscan agencia de b",
+      "instagram": {
+        "id": "18125128003973992",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhqwDpTRrgv/",
+        "reach": 15,
+        "saved": 0,
+        "shares": 0,
+        "views": 19,
+        "ig_reels_avg_watch_time": 5823,
+        "ig_reels_video_view_total_time": 93178
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1778703843877886/"
+      }
+    },
+    "2027-01-01-reel-historia-taller-drones": {
+      "tipo": "reel",
+      "fecha": "2027-01-01T16:30:00-06:00",
+      "tema": "Son las 5 de la tarde y en tu taller de drones hay 3 drones esperando… y 16 mensajes sin c",
+      "instagram": {
+        "id": "17983415280173289",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/Dhq4XqipBKc/",
+        "reach": 102,
+        "saved": 0,
+        "shares": 0,
+        "views": 112,
+        "ig_reels_avg_watch_time": 6209,
+        "ig_reels_video_view_total_time": 639573
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/29781960951455054/"
+      }
+    },
+    "2027-01-01-reel-historia-comida-saludable": {
+      "tipo": "reel",
+      "fecha": "2027-01-01T19:30:00-06:00",
+      "tema": "Es 1 de enero, 8 de la noche, todos prometieron comer sano… y a tu negocio de comida salud",
+      "instagram": {
+        "id": "18185851384443471",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhrNAM3h_sg/",
+        "reach": 17,
+        "saved": 0,
+        "shares": 0,
+        "views": 19,
+        "ig_reels_avg_watch_time": 4955,
+        "ig_reels_video_view_total_time": 84243
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1220025103928440/"
+      }
+    },
+    "2027-01-01-reel-historia-escuela-tenis": {
+      "tipo": "reel",
+      "fecha": "2027-01-01T20:45:00-06:00",
+      "tema": "Son las 9 de la noche del 1 de enero y tu escuela de tenis ya cerró 🎾",
+      "instagram": {
+        "id": "17895606696689391",
+        "comments_count": 0,
+        "like_count": 0,
+        "media_product_type": "REELS",
+        "permalink": "https://www.instagram.com/reel/DhrVk5zBrW5/",
+        "reach": 103,
+        "saved": 0,
+        "shares": 0,
+        "views": 108,
+        "ig_reels_avg_watch_time": 5910,
+        "ig_reels_video_view_total_time": 608749
+      },
+      "facebook": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0,
+        "permalink": "/reel/1042447365027469/"
       }
     }
   }
